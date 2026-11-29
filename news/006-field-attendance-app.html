@@ -15,13 +15,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>職人の移動時間を30%削減する「出面管理アプリ」の作り方 | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/006-field-attendance-app.html">
-    <meta name="description" content="現場ごとの職人配置、まだホワイトボードや紙の台帳で管理していませんか？朝礼で人数を確認し、誰がどの現場に行ったか電話で追いかける。この「段取り時間」が積み重なると、月に何時間もの損失になります。
-ノー">
+    <meta name="description" content="工務店の現場配置や出面表をホワイトボード・紙台帳から脱却！Googleフォームやスプレッドシート、Glide等のノーコードツールで自社専用「出面管理アプリ」を作り、直行直帰と月次集計の自動化を実現する手順を解説します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
     <meta property="og:title" content="職人の移動時間を30%削減する「出面管理アプリ」の作り方 | BuildMate">
-    <meta property="og:description" content="現場ごとの職人配置、まだホワイトボードや紙の台帳で管理していませんか？朝礼で人数を確認し、誰がどの現場に行ったか電話で追いかける。この「段取り時間」が積み重なると、月に何時間もの損失になります。
-ノー">
+    <meta property="og:description" content="工務店の出面管理をノーコードでアプリ化し、職人の直行直帰と移動時間30%削減・月次出面集計の自動化を実現する実践手順を元・施工管理が解説します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/006-field-attendance-app.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -41,15 +39,15 @@
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "職人の移動時間を30%削減する「出面管理アプリ」の作り方", "datePublished": "2025-12-21", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/006-field-attendance-app.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "職人の移動時間を30%削減する「出面管理アプリ」の作り方", "datePublished": "2025-12-21", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/006-field-attendance-app.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -70,8 +68,8 @@
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -81,53 +79,192 @@
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>職人の移動時間を30%削減する「出面管理アプリ」の作り方</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>職人の移動時間を30%削減する「出面管理アプリ」の作り方</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">業務効率化</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">職人の移動時間を<wbr>30%<wbr>削減する「出面管理アプリ」の作り方</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>現場ごとの職人配置、まだホワイトボードや紙の台帳で管理していませんか？朝礼で人数を確認し、誰がどの現場に行ったか電話で追いかける。この「段取り時間」が積み重なると、月に何時間もの損失になります。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">ノーコードで自社専用アプリを作る</h2>
-<p>GlideやNotion、Googleスプレッドシートを組み合わせれば、プログラミング不要で出面管理アプリが作れます。職人がスマホで「現場名・出勤時間・作業内容」を入力するだけで、事務所側にリアルタイムで情報が届きます。</p>
-<ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/80 bg-wa-bg p-4 rounded-lg">
-<li>直行直帰が可能になり、移動コストが削減</li>
-<li>稼働状況が可視化され、人員配置の最適化ができる</li>
-<li>月次の出面集計も自動化できる</li>
-</ul>
-<p>導入コストはほぼゼロ。まずはGoogleフォームとスプレッドシートだけでも始められます。「現場の職人が使いやすいか」を最優先に設計することが、定着の鍵です。移動時間が30%削減されると、その分だけ現場の作業時間に充てられます。積み重ねると、年間で大きな差になります。</p>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="013-voice-daily-report.html" class="text-wa-brand hover:underline">紙の日報はもう古い？音声入力で終わらせる現場報告</a></li>
-      <li><a href="021-task-management.html" class="text-wa-brand hover:underline">現場監督の「言ったつもり」をなくすタスク管理術</a></li>
-      <li><a href="030-electronic-contract.html" class="text-wa-brand hover:underline">電子契約の導入で印紙代と郵送コストをゼロにする</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">業務効率化</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">職人の移動時間を<wbr>30%<wbr>削減する「出面管理アプリ」の<wbr>作り方</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2025.12.21（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">「毎朝、事務所に一度集合してホワイトボードを確認してから現場へ向かう」——その往復時間、月に何時間ロスしていますか？</p>
+        <p class="mb-4">工務店やリフォーム会社にとって、現場ごとの職人配置と出面（でづら）の管理は毎日の要です。しかし、いまだに事務所のホワイトボードや紙の出面表、あるいは電話と口頭での確認に頼っている現場は少なくありません。朝礼のために一度会社へ立ち寄り、夕方も紙の報告を書くために戻ってくる運用では、職人の移動時間とガソリン代がかさみ、現場の作業時間そのものが削られてしまいます。</p>
+        <p class="mb-8">かといって、月額数万円もする大手ゼネコン向けの建設DXシステムを導入しても、機能が多すぎて現場の職人が使いこなせないのが実情です。そこでおすすめしたいのが、<strong>Googleフォーム・Googleスプレッドシート・Glideなどのノーコードツール</strong>を使い、貴社だけのシンプルな「出面管理アプリ」をほぼゼロコストで作る方法です。本記事では、直行直帰を実現して移動時間を30%削減し、月末の集計作業まで自動化する具体的な作り方を解説します。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. 紙・ホワイトボード管理とノーコード出面管理アプリの比較</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. 最短1日で動く！自作「出面管理アプリ」4ステップ構築法</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！出面アプリ設計＆AI相談プロンプト例</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 職人に定着させるための現場ルールと注意点</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. 紙・ホワイトボード管理とノーコード出面管理アプリの比較</h2>
+        <p class="mb-4">「うちは社員数人だからホワイトボードで十分」と感じていても、直行直帰ができないことで発生する移動ロスや、月末に経理・事務が紙の出面表をExcelへ手入力する手間は想像以上に大きな負担です。従来の管理方法と、ノーコードで作る自社専用アプリの違いを整理しました。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">比較項目</th>
+                <th class="border border-wa-border p-3 text-left">ホワイトボード・紙台帳</th>
+                <th class="border border-wa-border p-3 text-left">ノーコード出面管理アプリ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">朝の集合・移動</td>
+                <td class="border border-wa-border p-3">事務所集合や電話確認が必要で往復ロスが発生</td>
+                <td class="border border-wa-border p-3">スマホで現場から直行直帰でき移動時間を約30%削減</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">稼働状況の把握</td>
+                <td class="border border-wa-border p-3">事務所に戻らないと誰がどこにいるか分からない</td>
+                <td class="border border-wa-border p-3">社長・監督のスマホでリアルタイムに全現場を一覧確認</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">月末の出面集計</td>
+                <td class="border border-wa-border p-3">紙を集めて電卓・Excelへ転記（半日〜1日かかる）</td>
+                <td class="border border-wa-border p-3">スプレッドシートで現場別・職人別に自動集計</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">導入・運用コスト</td>
+                <td class="border border-wa-border p-3">無料だが「見えない人件費・燃料費」が大きい</td>
+                <td class="border border-wa-border p-3">Googleツール中心なら月額0円〜数千円から開始可能</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. 最短1日で動く！自作「出面管理アプリ」4ステップ構築法</h2>
+        <p class="mb-4">プログラミングの知識は不要です。まずはGoogleフォームとスプレッドシートで「最小限の仕組み」を動かし、現場の声を聞きながらGlideやNotionで見やすいアプリ画面へ進化させるのが失敗しないコツです。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：入力項目を「5つだけ」に絞る</strong><br>最初から細かい項目を増やすと職人が入力を嫌がります。「①氏名（プルダウン選択）」「②現場名（プルダウン選択）」「③区分（入場・退場・半日）」「④作業内容（大工・解体・内装など選択式）」「⑤備考（任意）」の5項目だけに絞りましょう。</li>
+          <li><strong>ステップ2：Googleフォームを作成し、スプレッドシートへ自動連携する</strong><br>Googleフォームで上記5項目を設定し、「回答をスプレッドシートにリンク」をオンにします。これだけで、送信ボタンが押された瞬間に日時・担当者・現場名が1行ずつ自動記録されます。</li>
+          <li><strong>ステップ3：職人のスマホのホーム画面にショートカットを配置する</strong><br>新しいアプリをダウンロードしてもらう必要はありません。フォームのURL（またはGlideで作った画面のURL）をLINEで送り、スマホのホーム画面に「出面報告」アイコンとして追加してもらうだけで、ワンタップで開けるようになります。</li>
+          <li><strong>ステップ4：スプレッドシートで「現場別・人別」の月次集計表を自動化する</strong><br>別シートにQUERY関数やピボットテーブル、あるいはCOUNTIFS関数を組んでおけば、「今月、A様邸に何人工かかったか」「田中職人が何日稼働したか」がリアルタイムで自動集計されます。原価管理や給与・外注費の照合が一瞬で終わります。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！出面アプリ設計＆AI相談プロンプト例</h2>
+        <p class="mb-4">スプレッドシートの集計関数や、出面登録と同時にLINE・チャットへ通知を送るGAS（Google Apps Script）のコードは、ChatGPTやClaudeに以下のプロンプトを貼るだけで一発で生成できます。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 役割
+あなたは、中小工務店向けのGoogleスプレッドシート設計と業務自動化（GAS）の専門家です。
+
+# 目的
+Googleフォームで受け取った「職人の出面データ」を、スプレッドシートで自動集計するためのシート設計と関数を作ってください。
+
+# フォームの入力列（シート名：フォームの回答 1）
+A列：タイムスタンプ
+B列：職人名
+C列：現場名
+D列：勤務区分（終日=1.0、午前のみ=0.5、午後のみ=0.5）
+E列：工種（大工・基礎・内装・設備など）
+F列：備考
+
+# 作ってほしいもの
+1. 「月次_職人別集計」シートのレイアウトと、月を指定すると職人ごとの合計人工数を出すSUMIFS関数
+2. 「現場別_原価集計」シートのレイアウトと、現場ごとの累計人工数を出す関数
+3. 現場でスマホ入力するときにミスを減らすためのGoogleフォーム設定のコツ（3点）
+
+# 条件
+Excelや関数に詳しくない事務担当者でもコピーしてそのまま貼り付けられるように、セル番地を具体的に示してください。</pre>
+        </div>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 職人に定着させるための現場ルールと注意点</h2>
+        <p class="mb-4">どれほど便利な出面管理アプリを作っても、現場で使われなければ意味がありません。導入初期に必ず押さえておきたい3つの定着ポイントがあります。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>「自由入力」を極力なくし、タップだけで15秒以内に終わらせる</strong>：現場では手袋を外して文字を打つのが最大のストレスです。氏名も現場名もすべて選択式にし、「開いて3回タップして送信」で完結する設計にしましょう。</li>
+          <li><strong>紙の出面表との「二重管理」を長引かせない</strong>：移行期間の1〜2週間だけ並行運用したら、翌月からは「アプリに入力された分だけを出面として集計する」と明確に切り替えることが定着の近道です。</li>
+          <li><strong>位置情報（GPS）での過度な監視にしない</strong>：「サボりを監視するためのツール」と受け止められると現場の反発を招きます。「直行直帰を増やして早く帰れるようにする」「月末の面倒な紙記入をなくす」という職人側のメリットを最初に丁寧に伝えましょう。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">住宅・リフォームの施工管理として約3年半で約1,200件の現場を回っていた頃、朝夕の事務所往復や「今誰がどこにいるか」の電話確認だけで1日の体力が削られるのを痛いほど実感しました。その後、建築系SaaSの200社超の導入支援に携わって痛感したのは、現場は1分1秒変化しており、疲れて帰社してから細かい入力を求める仕組みは必ず定着しないということです。裏側はスプレッドシートやGASで集計までしっかりつなぎつつ、現場の人が触る画面は「今あるGoogle環境」に小さく足したフォーム1枚・数タップで終わる設計が一番強い。私自身エンジニア出身ではありませんが、AIと一緒に組めば自社仕様の出面管理は十分作れます。まずは高機能なアプリを目指さず、Googleフォーム1枚から試してみてください。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>ホワイトボード・紙の出面管理は、直行直帰の妨げと月末集計の大きな時間ロスを生んでいる</li>
+          <li>Googleフォーム＋スプレッドシートなら初期費用ゼロ・最短1日で自社専用の出面管理アプリが作れる</li>
+          <li>入力項目は5つ以内の選択式に絞り、「15秒で送信完了」の使いやすさを最優先に設計する</li>
+          <li>集計関数やGASの通知設定はAIにプロンプトで書かせれば、プログラミング未経験でも構築できる</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. スマホ操作が苦手なベテラン職人でも使えますか？</p>
+            <p class="text-wa-text text-base m-0">はい、文字入力をなくして「自分の名前と現場名をタップして送信するだけ」にすれば、普段LINEを使えている方なら問題なく操作できます。最初は社長や現場監督が一緒にホーム画面へアイコンを追加してあげるとスムーズです。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. GoogleフォームとGlide（ノーコードアプリ）はどちらから始めるべきですか？</p>
+            <p class="text-wa-text text-base m-0">まずは無料で即スタートできるGoogleフォーム＋スプレッドシートで1ヶ月運用するのがおすすめです。項目が固まり、「職人側からも過去の出面履歴を見たい」などの要望が出てきた段階でGlideへ移行すると無駄がありません。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 外注の協力業者さんにも同じ仕組みを使ってもらえますか？</p>
+            <p class="text-wa-text text-base m-0">はい、協力業者さんの屋号と人数を選択できるようにしておけば、現場の入場者管理と月末の請求書照合（「本当にこの日に入っていたか」の確認）にもそのまま活用できます。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="013-voice-daily-report.html" class="text-wa-brand hover:underline">紙の日報はもう古い？音声入力で終わらせる現場報告</a></li>
+            <li><a href="021-task-management.html" class="text-wa-brand hover:underline">現場監督の「言ったつもり」をなくすタスク管理術</a></li>
+            <li><a href="030-electronic-contract.html" class="text-wa-brand hover:underline">電子契約の導入で印紙代と郵送コストをゼロにする</a></li>
+            <li><a href="../gas.html" class="text-wa-brand hover:underline">【無料】工務店向けGoogle（GAS）業務自動化事例を見る</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">住宅・リフォームの施工管理として約3年半で約1,200件の現場を担当した後、建築系SaaSの200社超の導入支援に携わってきた。エンジニア未経験からAIを使ってGASやGoogleマップ・スプレッドシート連携、現場向けWebツールを自ら構築。「裏側はしっかりつなぎ、現場が触る画面は迷わず・負担なく」を設計基準に、今ある環境へ小さく足す中小工務店向けAI・自動化を伴走支援。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">貴社仕様の「出面管理・自動集計の仕組み」を一緒に作りませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、高額ソフトに頼らないGoogleフォーム・スプレッドシート・GASでの現場管理設計を伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -141,38 +278,33 @@
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>

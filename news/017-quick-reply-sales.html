@@ -15,15 +15,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>リフォーム営業の成約率を上げる「即レス」の仕組みづくり | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/017-quick-reply-sales.html">
-    <meta name="description" content="問い合わせへの返信が翌日になっていませんか？リフォームを検討するお客様は、複数の会社に同時に問い合わせを送っています。最初に返信した会社が、商談の主導権を握ります。
-AIで「即レス」を仕組み化する
-問">
+    <meta name="description" content="リフォームの相見積もりで商談化率を1.5〜2倍に引き上げる「5分以内の即レス」の仕組みを解説。現場にいながらスマホとAI・Google連携で一次返信を完結させる手順とコピペ用プロンプトを紹介します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
     <meta property="og:title" content="リフォーム営業の成約率を上げる「即レス」の仕組みづくり | BuildMate">
-    <meta property="og:description" content="問い合わせへの返信が翌日になっていませんか？リフォームを検討するお客様は、複数の会社に同時に問い合わせを送っています。最初に返信した会社が、商談の主導権を握ります。
-AIで「即レス」を仕組み化する
-問">
+    <meta property="og:description" content="リフォームの相見積もりで商談化率を1.5〜2倍に引き上げる「5分以内の即レス」の仕組みを、AIとスマホ通知で実現する具体手順とプロンプト付きで解説します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/017-quick-reply-sales.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -43,15 +39,15 @@ AIで「即レス」を仕組み化する
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "リフォーム営業の成約率を上げる「即レス」の仕組みづくり", "datePublished": "2026-04-11", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/017-quick-reply-sales.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "リフォーム営業の成約率を上げる「即レス」の仕組みづくり", "datePublished": "2026-04-11", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/017-quick-reply-sales.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -72,8 +68,8 @@ AIで「即レス」を仕組み化する
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -83,53 +79,192 @@ AIで「即レス」を仕組み化する
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>リフォーム営業の成約率を上げる「即レス」の仕組みづくり</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>リフォーム営業の成約率を上げる「即レス」の仕組みづくり</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">営業</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">リフォーム営業の成約率を<wbr>上げる「即レス」の仕組みづくり</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>問い合わせへの返信が翌日になっていませんか？リフォームを検討するお客様は、複数の会社に同時に問い合わせを送っています。最初に返信した会社が、商談の主導権を握ります。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">AIで「即レス」を仕組み化する</h2>
-<p>問い合わせメールが届いた瞬間にAIが内容を解析し、最適な返信文の下書きをスマホに通知する——この仕組みがあれば、現場にいながらでも5分以内の一次返信が可能になります。</p>
-<p>返信文のトーンや盛り込む情報もAIに任せられます。「水回りのリフォームについての問い合わせに、親しみやすい文体で返信して。見積もりは現地確認後と伝えること」といった指示で、そのまま送れる文章が出てきます。</p>
-<ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/80 bg-wa-bg p-4 rounded-lg">
-<li>返信速度が上がるだけで、商談化率が1.5〜2倍になる事例がある</li>
-<li>定型の問い合わせはテンプレートをAIに管理させる</li>
-<li>深夜の問い合わせにも翌朝一番で対応できる</li>
-</ul>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="032-ai-copywriting.html" class="text-wa-brand hover:underline">キャッチコピーひとつで反響が変わる！AIコピーライティング術</a></li>
-      <li><a href="050-vr-showcase.html" class="text-wa-brand hover:underline">VR内覧会で遠方のお客様ともスムーズに商談する</a></li>
-      <li><a href="001-ai-cost-reduction.html" class="text-wa-brand hover:underline">月8万円の削減！工務店がAI導入で最初にやるべき3つのこと</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">営業</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">リフォーム営業の成約率を<wbr>上げる<wbr>「即レス」の<wbr>仕組みづくり</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2026.04.11（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">せっかく来た問い合わせへの返信が「事務所に戻った夜」や「翌日」になっていませんか？</p>
+        <p class="mb-4">キッチン・お風呂・外壁塗装などのリフォームを検討しているお客様は、ポータルサイトやGoogle検索から<strong>3〜5社へ同時に問い合わせを送っている</strong>のが当たり前です。そのなかで商談の主導権を握り、最初に現地調査のアポを取れるのは、価格が一番安い会社ではなく<strong>「一番早く、丁寧に返事をくれた会社」</strong>です。</p>
+        <p class="mb-8">しかし少人数の工務店やリフォーム会社では、社長も営業も現場に出ているため、メールに気づくのが夕方以降になりがちです。そこで重要になるのが、個人の根性やスマホの張り付きに頼らず、<strong>AIと自動通知で「5分以内の即レス」を仕組み化すること</strong>です。実際に返信速度を上げるだけで、商談化率が1.5〜2倍に伸びた事例もあります。この記事では、現場にいながら即レスを実現する具体手順とプロンプトを解説します。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. 返信スピードで変わる「お客様の心理」と商談化率の差</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. 現場にいながら5分で一次返信する4ステップ仕組みづくり</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！問い合わせ種別ごとのAI即レスプロンプト</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 即レス運用で失敗しないための注意点（定型文感の回避・深夜対応）</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. 返信スピードで変わる「お客様の心理」と商談化率の差</h2>
+        <p class="mb-4">お客様が問い合わせボタンを押した瞬間が、検討意欲のピークです。そこから時間が経つほど記憶は薄れ、先に連絡をくれた他社と現地調査の日程が決まってしまいます。時間帯ごとの顧客心理と、取るべき対応の違いを整理しました。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">一次返信までの時間</th>
+                <th class="border border-wa-border p-3 text-left">お客様の心理状態</th>
+                <th class="border border-wa-border p-3 text-left">商談・現調アポへの影響</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">5分〜15分以内（即レス）</td>
+                <td class="border border-wa-border p-3">まだスマホを見ている。「対応が早くて頼もしい」と好印象</td>
+                <td class="border border-wa-border p-3 font-bold">そのまま日程調整まで進みやすく、商談化率が1.5〜2倍に向上</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">1〜3時間後</td>
+                <td class="border border-wa-border p-3">他の用事に入っているが、まだ問い合わせ内容を覚えている</td>
+                <td class="border border-wa-border p-3">他社との比較対象には残るが、1社目の優位性は薄れる</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">当日夜〜翌日</td>
+                <td class="border border-wa-border p-3">すでに他社から返信が来ており、現調の仮予定が入り始めている</td>
+                <td class="border border-wa-border p-3">メールが開封されにくくなり、「当て馬」になりやすい</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">2日以上経過</td>
+                <td class="border border-wa-border p-3">「忙しい会社なんだな」「工事後も連絡が遅そう」と不安になる</td>
+                <td class="border border-wa-border p-3">ほぼ失注。広告費・集客コストがそのまま無駄になる</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="mb-4">大切なのは、最初から完璧な概算見積りを出すことではありません。<strong>「お問い合わせありがとうございます。内容を拝見しました。まずは現地を確認させていただくため、ご都合の良い候補日を2〜3ついただけますか？」という一次返信を、相手の熱が冷めないうちに届けること</strong>が勝負を分けます。</p>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. 現場にいながら5分で一次返信する4ステップ仕組みづくり</h2>
+        <p class="mb-4">忙しい現場の合間でも無理なく即レスを回すには、「気づく仕組み」と「文章を作る仕組み」を分けて整えるのがポイントです。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：問い合わせ受信をスマホのチャットへ即時転送する</strong><br>ホームページやポータルサイトの問い合わせメールを、GmailのフィルタやGAS（Google Apps Script）を使って、普段見ているLINEやChatworkへ自動通知します。メールボックスを開き忘れる事故がゼロになります。</li>
+          <li><strong>ステップ2：問い合わせ内容をAIに読ませて返信下書きを自動生成する</strong><br>届いた本文をAIに渡す（またはGAS＋AIで自動下書きを作る）ことで、「水回り」「外壁」「補助金希望」など内容に合わせた丁寧な一次返信案が10秒で用意されます。</li>
+          <li><strong>ステップ3：候補日と担当者名だけ確認して送信する</strong><br>現場の休憩時間や移動前にスマホで下書きを確認し、お名前と現地調査の候補日（例：「今週金曜の午前・土曜の午後」）だけを微調整して送信します。ここまで慣れれば<strong>2〜3分</strong>で完了します。</li>
+          <li><strong>ステップ4：深夜の問い合わせは「自動受付＋翌朝8時の即レス」で拾う</strong><br>リフォームの問い合わせは21時〜24時に集中します。フォーム送信直後に「受付完了と翌朝9時までにご連絡する旨」を自動返信し、翌朝一番にAI下書きから個別返信を送れば、夜間の機会損失も防げます。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！問い合わせ種別ごとのAI即レスプロンプト</h2>
+        <p class="mb-4">以下のプロンプトをChatGPT・Claude・Geminiに保存しておき、届いた問い合わせ文を末尾に貼り付けるだけで、そのまま送れる一次返信文が完成します。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 役割
+あなたは地域密着の工務店・リフォーム会社の誠実な営業担当です。
+
+# 目的
+以下の【お客様からの問い合わせ】に対して、安心感を与えつつ現地調査の日程調整へスムーズにつなげる「一次返信メール」を作成してください。
+
+# 返信文のルール
+- 親しみやすく丁寧な文体（堅苦しい定型文っぽさを避ける）
+- 問い合わせ内容（工事箇所・お悩み）に具体的に一言触れる
+- 金額は正確なご提案のため「現地確認後にお見積り」と優しく伝える
+- 押し売り感を出さず、現地調査の希望日時を2〜3候補うかがう結びにする
+- 全体で250〜350字程度（スマホでスクロールせず読める長さ）
+
+# 自社の条件
+- 会社名：〇〇工務店／担当：〇〇
+- 直近で現地調査できる候補日：〇月〇日（午前）、〇月〇日（午後）
+
+# お客様からの問い合わせ
+（ここにお客様からのメール・フォーム内容を貼り付け）</pre>
+        </div>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 即レス運用で失敗しないための注意点（定型文感の回避・深夜対応）</h2>
+        <p class="mb-4">返信が速いだけでは、かえって「機械的な自動返信だ」と受け取られてしまうことがあります。次の3つを意識するだけで返信率は大きく変わります。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>お客様の言葉を一言だけ拾って返す</strong>：「築25年のキッチン交換ですね」「冬場のお風呂の寒さはお辛いですよね」と具体的な一言を入れるだけで、「ちゃんと読んでくれた」という信頼が生まれます。</li>
+          <li><strong>AIの完全自動送信は避け、人間が10秒チェックする</strong>：クレームや特殊な事情が含まれる問い合わせにAIが誤った返答をしないよう、「下書き作成まで自動化・送信ボタンは人間」の半自動運用が最も安全です。</li>
+          <li><strong>返信がないお客様への「3日後フォロー」も仕組みにする</strong>：一次返信後に音沙汰がない場合も、「先日の件、その後いかがでしょうか？概算の目安だけでもお送りできます」と3日後に軽くフォローするだけで、2〜3割の商談が復活します。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">約1,200件の現場を経験し、200社超の導入支援に携わるなかで、腕の良い工務店ほど「現場に誠実に向き合っているからこそ返信が遅れ、悔しい思いをする」場面を何度も見てきました。かといって高額な営業管理ツールを入れても、現場では使いこなせず定着しないことが少なくありません。私自身も非エンジニアから生成AIとGASを学びましたが、まずは今お使いのGmailやLINE、Googleスプレッドシートを活かし、足りない「気づく・下書きする」だけを補うのが一番続きます。即レスで生まれた安心感は、そのままお客様との信頼関係や将来の紹介につながっていきます。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>相見積もりが当たり前のリフォーム営業では、5〜15分以内の一次返信が商談化率を1.5〜2倍に引き上げる</li>
+          <li>「スマホへの即時通知」＋「AIによる返信下書き生成」を組み合わせれば、現場にいながら3分で返信できる</li>
+          <li>完全自動送信ではなく「下書きまで自動化・最終確認は人間」にすることで、温かみと安全性を両立できる</li>
+          <li>深夜の問い合わせは受付自動返信＋翌朝一番の個別返信で拾い、3日後の軽いフォローまで仕組み化する</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 問い合わせ通知やAI下書きの自動化には高額なツールが必要ですか？</p>
+            <p class="text-wa-text text-base m-0">いいえ、高額な営業管理システム（CRM）は不要です。GmailとGoogleスプレッドシート、GAS（Google Apps Script）を組み合わせれば、ほぼ無料〜月額数千円のコストで通知から下書き作成まで仕組み化できます。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 電話で折り返すのと、メール・LINEで即レスするのはどちらが良いですか？</p>
+            <p class="text-wa-text text-base m-0">まずはメールやLINEで即レスし、「お電話でのご相談をご希望でしたら、ご都合の良い時間帯をお知らせください」と添えるのがおすすめです。仕事中や家事中に突然電話がかかってくるのを避けたいお客様が増えているためです。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 概算金額を聞かれたとき、一次返信で金額を書くべきですか？</p>
+            <p class="text-wa-text text-base m-0">「標準的なキッチン交換ですと〇〇万円〜〇〇万円が目安ですが、配管状況によって変わるため正確な金額は現地確認後にご案内します」と、幅のある目安＋現地確認の必要性をセットで伝えると、安心感とアポ率の両方が高まります。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="032-ai-copywriting.html" class="text-wa-brand hover:underline">キャッチコピーひとつで反響が変わる！AIコピーライティング術</a></li>
+            <li><a href="050-vr-showcase.html" class="text-wa-brand hover:underline">VR内覧会で遠方のお客様ともスムーズに商談する</a></li>
+            <li><a href="001-ai-cost-reduction.html" class="text-wa-brand hover:underline">月8万円の削減！工務店がAI導入で最初にやるべき3つのこと</a></li>
+            <li><a href="../gas.html" class="text-wa-brand hover:underline">【無料】工務店向けGoogle（GAS）業務自動化事例を見る</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">接客・営業の現場を経て、施工管理として約1,200件の建築・リフォーム現場を経験。その後、建設業向けSaaSで200社超の導入支援に携わる。2024年秋から非エンジニアとしてゼロから生成AIを学び、GASや業務ツール、170ページ超の自社サイトまで自ら構築。「今ある道具を活かし、AIは手段として小さく始める」を信条に、中小工務店向けのAI・Google活用を伴走支援。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">貴社の問い合わせ対応を「5分即レス体制」に整えませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、Gmail・LINE・AIを連携した即レス通知や追客の仕組みづくりを伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -143,38 +278,33 @@ AIで「即レス」を仕組み化する
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>

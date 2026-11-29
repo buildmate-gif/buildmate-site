@@ -15,11 +15,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ニュースレター作成時間を3日から30分に短縮する技 | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/023-newsletter-30min.html">
-    <meta name="description" content="季節ごとにお客様へ送るニュースレター。「内容を考えて、文章を書いて、レイアウトを整えて……」と気づけば3日がかりの作業になっていませんか。手間がかかりすぎて、いつの間にか発行が止まってしまうケースも多">
+    <meta name="description" content="工務店・リフォーム会社のOB向けニュースレター作成を3日から30分へ短縮する方法を解説。生成AIによる企画・記事執筆とCanvaテンプレート活用の実践手順、コピペ用プロンプトを紹介します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
     <meta property="og:title" content="ニュースレター作成時間を3日から30分に短縮する技 | BuildMate">
-    <meta property="og:description" content="季節ごとにお客様へ送るニュースレター。「内容を考えて、文章を書いて、レイアウトを整えて……」と気づけば3日がかりの作業になっていませんか。手間がかかりすぎて、いつの間にか発行が止まってしまうケースも多">
+    <meta property="og:description" content="工務店・リフォーム会社のOB向けニュースレター作成を3日から30分へ短縮する方法を解説。生成AIによる企画・記事執筆とCanvaテンプレート活用の実践手順、コピペ用プロンプトを紹介します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/023-newsletter-30min.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -39,15 +39,15 @@
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "ニュースレター作成時間を3日から30分に短縮する技", "datePublished": "2026-11-04", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/023-newsletter-30min.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "ニュースレター作成時間を3日から30分に短縮する技", "datePublished": "2026-11-04", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/023-newsletter-30min.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -68,8 +68,8 @@
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -79,48 +79,193 @@
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>ニュースレター作成時間を3日から30分に短縮する技</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>ニュースレター作成時間を3日から30分に短縮する技</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">アフター</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">ニュースレター作成時間を<wbr>3日から30分に<wbr>短縮する技</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>季節ごとにお客様へ送るニュースレター。「内容を考えて、文章を書いて、レイアウトを整えて……」と気づけば3日がかりの作業になっていませんか。手間がかかりすぎて、いつの間にか発行が止まってしまうケースも多く見られます。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">AIに「企画から文章まで」任せる</h2>
-<p>「春向けのニュースレター。読者は50代の住宅オーナー。内容は花粉と換気の話と、外壁点検の時期の案内。温かみのある文体で」と入力するだけで、構成案と本文の下書きが数分で完成します。</p>
-<p>現場写真を数枚追加して、自分らしい言葉に少し手を加えれば完成です。CanvaなどのデザインツールにもAIが搭載されてきており、レイアウトも半自動化できるようになっています。発行が続けば、お客様との接点が生まれ、紹介受注につながる確率も高まります。</p>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="002-afterservice-letter.html" class="text-wa-brand hover:underline">「売りっぱなし」と言わせない。AIで書く心のこもった手紙術</a></li>
-      <li><a href="008-claim-to-asset.html" class="text-wa-brand hover:underline">クレームを資産に変える！アフターメンテナンスの自動化戦略</a></li>
-      <li><a href="028-line-progress-report.html" class="text-wa-brand hover:underline">「施主様向けLINE」で満足度を高める進捗報告のコツ</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">アフター</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">ニュースレター作成時間を<wbr>3日から30分に<wbr>短縮する技</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2026.11.04（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">「ネタ出し、執筆、レイアウト調整……気づけば3日がかりで、結局3号目で止まってしまった」——そんなお悩みはありませんか？</p>
+        <p class="mb-4">季節ごとにお施主様へ届けるニュースレターは、OB客との接点を保ち、リフォームの相談やご友人紹介を自然に生み出す強力なツールです。しかし、少人数の工務店では専任の広報担当がいないため、「白い紙を前に1時間悩む」「Wordの図がズレてイライラする」と負担が膨らみ、いつの間にか休刊してしまうケースが後を絶ちません。</p>
+        <p class="mb-8">ニュースレターは「完璧な雑誌」を作る必要はありません。<strong>大切なのは、無理なく季節ごとに届き続けること</strong>です。ChatGPTやClaudeに企画から下書きまでを任せ、Canvaの固定テンプレートに流し込む仕組みを作れば、作成時間は<strong>3日から30分</strong>まで圧縮できます。この記事では、今日から続けられる時短ワークフローとプロンプトを解説します。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. ニュースレター作成に3日かかる理由と30分化する内訳</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. AI＋Canvaで30分仕上げる4ステップ手順</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！季節のニュースレター一括作成プロンプト例</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 「読まれる・捨てられない」紙面にするための注意点</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. ニュースレター作成に3日かかる理由と30分化する内訳</h2>
+        <p class="mb-4">ニュースレターが重労働になる原因は、「毎回ゼロから構成とデザインを考えていること」にあります。紙面の枠組み（A4両面・4コーナーなど）を固定し、文章のたたき台をAIに任せると、作業時間は劇的に変わります。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">作業工程</th>
+                <th class="border border-wa-border p-3 text-left">従来のやり方（計2〜3日）</th>
+                <th class="border border-wa-border p-3 text-left">AI＋テンプレ活用（計30分）</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">企画・ネタ出し</td>
+                <td class="border border-wa-border p-3">何を書くか悩み続け、半日以上かかる</td>
+                <td class="border border-wa-border p-3">季節と読者層をAIに伝え、3分で確定</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">本文の執筆</td>
+                <td class="border border-wa-border p-3">仕事終わりに少しずつ書いて1〜2日</td>
+                <td class="border border-wa-border p-3">AIが4コーナー分を一括生成＋手直し10分</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">写真選び・配置</td>
+                <td class="border border-wa-border p-3">Wordで画像がズレて微調整に数時間</td>
+                <td class="border border-wa-border p-3">Canvaの固定枠に写真をドラッグ＆ドロップで10分</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">誤字チェック・PDF化</td>
+                <td class="border border-wa-border p-3">印刷して目視確認、直しが何度も発生</td>
+                <td class="border border-wa-border p-3">AI校正＋Canvaから印刷用PDF書き出しで7分</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. AI＋Canvaで30分仕上げる4ステップ手順</h2>
+        <p class="mb-4">A4両面（表・裏の2ページ）を基本フォーマットとして、次の4ステップで回すのが中小工務店に最もおすすめの型です。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：毎号おなじ「4つの定番コーナー」を固定する</strong><br>①代表（またはスタッフ）の季節のひとこと、②季節の住まいお手入れ豆知識（例：春の花粉と換気、梅雨のカビ対策）、③最近の現場・施工事例ピックアップ、④点検・相談会や補助金のお知らせ——この4枠を固定すれば、毎回構成で迷いません。</li>
+          <li><strong>ステップ2：AIに4コーナー分の下書きをまとめて作らせる</strong><br>「春号」「読者は40〜60代の住宅オーナー」「今回のテーマは花粉対策と外壁点検」と条件を伝え、各コーナーの文字数指定つきで一括生成します。</li>
+          <li><strong>ステップ3：「代表のひとこと」だけ自分の体験へ差し替える</strong><br>お手入れ豆知識はAIの文章をベースに整えつつ、代表コラムだけは「最近行った地元の美味しいお店」「孫とのエピソード」など3行の箇条書きをAIへ渡して自然な文章に整えてもらうと、一気に親近感が湧きます。</li>
+          <li><strong>ステップ4：Canvaのテンプレートを複製して文字と写真を入れ替える</strong><br>初回だけCanvaでA4両面の枠を作っておけば、2号目以降は「ページを複製」してテキストを貼り替え、スマホで撮った現場写真やスタッフの笑顔写真を2〜3枚差し込むだけで印刷用PDFが完成します。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！季節のニュースレター一括作成プロンプト例</h2>
+        <p class="mb-4">以下のプロンプトをChatGPTやClaudeに貼り付け、【今回の発行条件】だけ季節に合わせて書き換えれば、A4両面ニュースレターの原稿が一発で揃います。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 役割
+あなたは、地域密着の工務店でOB施主様向けニュースレターを編集するライターです。
+
+# 目的
+以下の【今回の発行条件】をもとに、A4両面ニュースレター（4コーナー構成）の原稿を作成してください。
+
+# 読者像とトーン
+- 読者：貴社で新築・リフォームをされた40〜60代の住宅オーナー様
+- トーン：専門用語をかみ砕き、親しみやすく温かみのある文体（売り込み感は出さない）
+
+# 出力構成と文字数
+1. タイトル案（3つ）
+2. コーナー1：代表の季節のひとこと（約200字）※以下のネタメモを自然な文章にする
+3. コーナー2：住まいのお手入れ豆知識（約350字・箇条書き3点つき）
+4. コーナー3：最近の現場から（約200字）※以下の施工メモを分かりやすく紹介
+5. コーナー4：暮らしの相談・点検のご案内（約150字）
+
+# 今回の発行条件
+- 発行号：春号（4月発行）
+- 代表のネタメモ：最近ウォーキングを始めた。近所の桜並木が満開できれいだった。
+- お手入れテーマ：春の花粉シーズンにおける24時間換気フィルター掃除と、外壁・コーキングのセルフチェック方法
+- 最近の現場メモ：築22年戸建てのキッチン交換＋LDKクロス貼替。奥様の家事動線が短くなり喜んでいただけた。
+- お知らせ：春の無料住まい点検受付中（LINEまたはお電話でお気軽に）</pre>
+        </div>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 「読まれる・捨てられない」紙面にするための注意点</h2>
+        <p class="mb-4">30分で発行できるようになっても、お施主様に読まれなければ意味がありません。反響が出る工務店のニュースレターに共通する3つの工夫を押さえておきましょう。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>売り込み比率は全体の2割以下にする</strong>：「今だけリフォーム割引！」ばかりではチラシと同じ扱いになり捨てられます。8割は暮らしに役立つ情報やスタッフの人柄が伝わる話題にし、相談案内は最後の隅にさりげなく置くのが鉄則です。</li>
+          <li><strong>AI任せの「当たり障りのない写真・文章」だけで終わらせない</strong>：フリー素材ばかり並べると他社の印刷物と区別がつきません。現場で作業する職人の背中や、スタッフの笑顔写真、地元の話題を1つ入れるだけで開封率と保存率が変わります。</li>
+          <li><strong>紙だけでなくPDFをLINEやホームページにも流用する</strong>：せっかく作ったニュースレターは、郵送するだけでなく公式LINEの配信やブログ記事にもそのまま転用しましょう。1回30分の作業で3つの接点（郵送・LINE・Web）を同時に動かせるため、費用対効果が跳ね上がります。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">200社超の工務店の支援に携わってきて何度も目にしたのが、「OB様向けにニュースレターを始めたけれど、社長や事務員さんが3日がかりになって3号目で止まってしまった」という光景です。せっかくの良い取り組みも、現場や日々の事務を圧迫してしまっては続きません。AIで企画と下書きの重荷を降ろし、Canvaの固定枠で30分に縮められれば、「また季節の便りを出そう」という余白が生まれます。事務作業を減らして「売った後」の接点を切らさないこと——その地道な積み重ねが、数年後の修繕相談やリフォーム、紹介受注へと自然につながっていきます。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>ニュースレターが続かない原因は「毎回ゼロから企画・執筆・レイアウトをやり直すこと」にある</li>
+          <li>4つの定番コーナーを固定し、AIに原稿を一括生成させ、Canvaテンプレに流し込めば30分で完成する</li>
+          <li>売り込みは2割以下に抑え、代表の日常ネタや現場写真を入れることで「捨てられない紙面」になる</li>
+          <li>完成したPDFは郵送だけでなく公式LINEやWebコラムにも転用でき、少ない手間でOB接点を最大化できる</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. ニュースレターは毎月出した方がよいですか？それとも季刊（年4回）で十分ですか？</p>
+            <p class="text-wa-text text-base m-0">少人数の工務店であれば、まずは無理なく続けられる「季刊（春・夏・秋・冬の年4回）」が最もおすすめです。季節ごとのお手入れテーマが作りやすく、郵送コストも抑えられます。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. Canvaを使ったことがなくてもレイアウトできますか？</p>
+            <p class="text-wa-text text-base m-0">はい、無料プランから始められ、ニュースレター用の日本語テンプレートも豊富に用意されています。初回に1つだけ貴社用の型を作ってしまえば、次回からは文字と写真を入れ替えるだけです。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 印刷や封入・発送作業も手間なのですが、効率化する方法はありますか？</p>
+            <p class="text-wa-text text-base m-0">ラクスルなどのネット印刷を使えば、PDFと宛名リスト（CSV）をアップロードするだけで印刷から郵送まで一括で完了します。手作業の封入・切手貼りを手放すことで、さらに継続しやすくなります。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="002-afterservice-letter.html" class="text-wa-brand hover:underline">「売りっぱなし」と言わせない。AIで書く心のこもった手紙術</a></li>
+            <li><a href="008-claim-to-asset.html" class="text-wa-brand hover:underline">クレームを資産に変える！アフターメンテナンスの自動化戦略</a></li>
+            <li><a href="028-line-progress-report.html" class="text-wa-brand hover:underline">「施主様向けLINE」で満足度を高める進捗報告のコツ</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">接客・営業の現場からキャリアを始め、約1,200件の建築・リフォーム現場で施工管理を経験。その後、建設向けSaaSで200社超の導入支援に携わってきた。非エンジニアながら2024年秋から生成AIとGASを実務で自ら構築・活用し、「中小工務店の『売った後』を、AIと業務改善で支える」を軸にBuildMateで伴走支援を提供。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">30分で回る「ニュースレター制作の型」を一緒に作りませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、貴社専用のAIプロンプト設計からCanvaテンプレート作成・LINE配信活用までを伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -134,38 +279,33 @@
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>

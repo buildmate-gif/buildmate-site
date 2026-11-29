@@ -15,11 +15,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>紙の日報はもう古い？音声入力で終わらせる現場報告 | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/013-voice-daily-report.html">
-    <meta name="description" content="夜8時、現場から帰ってきた職人が疲れた体でパソコンに向かい、日報を入力する。この光景、まだ続いていますか？日報は大切な記録ですが、疲弊した状態で書かれた文章は情報が抜け落ちがちで、読む側にも伝わりにく">
+    <meta name="description" content="夜遅くに現場から戻って書く紙の日報やPC入力を卒業！LINEのボイスメッセージやスマホの音声入力とAI整形を組み合わせて、しゃべるだけで1分で日報を完成させる工務店向けの実践手順とプロンプトを解説します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
     <meta property="og:title" content="紙の日報はもう古い？音声入力で終わらせる現場報告 | BuildMate">
-    <meta property="og:description" content="夜8時、現場から帰ってきた職人が疲れた体でパソコンに向かい、日報を入力する。この光景、まだ続いていますか？日報は大切な記録ですが、疲弊した状態で書かれた文章は情報が抜け落ちがちで、読む側にも伝わりにく">
+    <meta property="og:description" content="LINEやスマホの音声入力とAIを組み合わせ、職人がしゃべるだけで決まったフォーマットの現場日報が完成する運用手順とコピペ用プロンプトを解説します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/013-voice-daily-report.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -39,15 +39,15 @@
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "紙の日報はもう古い？音声入力で終わらせる現場報告", "datePublished": "2026-08-20", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/013-voice-daily-report.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "紙の日報はもう古い？音声入力で終わらせる現場報告", "datePublished": "2026-08-20", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/013-voice-daily-report.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -68,8 +68,8 @@
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -79,53 +79,195 @@
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>紙の日報はもう古い？音声入力で終わらせる現場報告</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>紙の日報はもう古い？音声入力で終わらせる現場報告</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">業務効率化</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">紙の日報は<wbr>もう古い？音声入力で<wbr>終わらせる現場報告</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>夜8時、現場から帰ってきた職人が疲れた体でパソコンに向かい、日報を入力する。この光景、まだ続いていますか？日報は大切な記録ですが、疲弊した状態で書かれた文章は情報が抜け落ちがちで、読む側にも伝わりにくいものです。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">しゃべるだけで日報が完成する</h2>
-<p>LINEのボイスメッセージで「今日は基礎工事の型枠を組んだ。天気は曇り、人数は3人、特に問題なし」と送るだけ。AIがそれを受け取り、決まったフォーマットの日報に自動変換して保存します。入力の手間がなくなれば、職人の負担は劇的に減ります。</p>
-<ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/80 bg-wa-bg p-4 rounded-lg">
-<li>記録漏れが減り、現場の状況把握の精度が上がる</li>
-<li>過去の日報をAIが集計し、工程の振り返りに活用できる</li>
-<li>LINEを使うので、新しいアプリを覚える必要がない</li>
-</ul>
-<p>日報は「義務」から「資産」に変わります。蓄積された記録は、次の現場の工程計画や見積もり精度の向上にも活きてきます。まず音声入力だけでも試してみてください。</p>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="006-field-attendance-app.html" class="text-wa-brand hover:underline">職人の移動時間を30%削減する「出面管理アプリ」の作り方</a></li>
-      <li><a href="021-task-management.html" class="text-wa-brand hover:underline">現場監督の「言ったつもり」をなくすタスク管理術</a></li>
-      <li><a href="030-electronic-contract.html" class="text-wa-brand hover:underline">電子契約の導入で印紙代と郵送コストをゼロにする</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">業務効率化</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">紙の日報は<wbr>もう古い？音声入力で<wbr>終わらせる現場報告</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2026.08.20（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">「夜8時、現場から戻った職人が疲れた体でパソコンに向かい、ポツポツと日報を打っている」——その光景、まだ続いていませんか？</p>
+        <p class="mb-4">工務店やリフォーム会社にとって、現場日報は進捗確認やトラブル防止、原価管理のために欠かせない記録です。ところが現実には、1日中体を動かしたあとに紙やExcelへ文章を書く負担が大きく、「異常なし」「予定通り作業」といった中身の薄い報告になりがちです。結果として、読む側にも現場の実態が伝わらず、ただ提出するだけの形骸化した業務になってしまいます。</p>
+        <p class="mb-8">この課題を解決するのが、<strong>スマホの音声入力（またはLINEのボイスメッセージ）と生成AIを組み合わせた「しゃべるだけ日報」</strong>です。現場を出る前の1分間、車に乗るタイミングで普段通りに話すだけで、AIが決まった書式の日報へ自動整形してくれます。本記事では、新しいアプリを覚えずに導入できる音声日報の具体手順と、すぐ使える整形プロンプトを解説します。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. 紙・手打ち日報と「音声＋AI日報」の違い</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. 今日から始められる！音声日報の4ステップ導入法</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！音声メモ→日報自動整形プロンプト例</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 現場で定着させるための注意点（誤変換・話し方の型）</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. 紙・手打ち日報と「音声＋AI日報」の違い</h2>
+        <p class="mb-4">音声入力の最大の強みは「書く労力がゼロになる」だけではありません。人間はキーボードで打つより話す方が3〜4倍の情報量を自然に出せるため、現場の細かな違和感やお客様とのちょっとした会話まで記録に残るようになります。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">比較項目</th>
+                <th class="border border-wa-border p-3 text-left">紙・PC手打ちの日報</th>
+                <th class="border border-wa-border p-3 text-left">音声入力＋AI整形の日報</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">1件あたりの作成時間</td>
+                <td class="border border-wa-border p-3">帰社後に15〜20分（残業の原因になる）</td>
+                <td class="border border-wa-border p-3">現場出発前に1〜2分で完了（直帰も可能）</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">記録の情報量・質</td>
+                <td class="border border-wa-border p-3">疲れて省略しがち（「異常なし」のみ等）</td>
+                <td class="border border-wa-border p-3">資材不足の予兆や施主様の要望まで自然に残る</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">書式の統一性</td>
+                <td class="border border-wa-border p-3">人によって書き方がバラバラで読みにくい</td>
+                <td class="border border-wa-border p-3">AIが毎回同じフォーマットへ自動で整える</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">過去データの活用</td>
+                <td class="border border-wa-border p-3">ファイルに綴じて終わり、見返さない</td>
+                <td class="border border-wa-border p-3">AIで集計し工程の振り返りや見積精度向上に活用</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. 今日から始められる！音声日報の4ステップ導入法</h2>
+        <p class="mb-4">いきなり高度なシステム連携を組む必要はありません。普段使っているスマホのマイク機能やLINEを活かし、次の4ステップで段階的に定着させるのがおすすめです。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：話す順番を「4点セット」だけ決める</strong><br>自由に話すと抜け漏れが出るため、「①現場名と天気・人数」「②今日終わった作業」「③明日の予定と必要な資材」「④気になったこと・施主様からの一言」の4つだけ順番に話すルールにします。</li>
+          <li><strong>ステップ2：現場を出る前にスマホへ吹き込む</strong><br>ChatGPTアプリやGeminiアプリのマイクボタン（またはスマホ標準の音声入力でLINEへ送信）を使い、「今日は佐藤様邸、天気は曇り、人数は3人。基礎の型枠を組んだ。明日は配筋検査の予定。特に問題なしだけど、前面道路が狭いので生コン車の誘導員が1人欲しい」のように普段の話し言葉で吹き込みます。</li>
+          <li><strong>ステップ3：AIに貴社フォーマットへ自動整形させる</strong><br>吹き込んだ音声テキストを、あらかじめ用意したプロンプト（後述）に通すだけで、敬語や箇条書きが整った見やすい日報が一瞬で完成します。誤字や建設用語の変換ミスもAIが文脈から自動で直してくれます。</li>
+          <li><strong>ステップ4：LINEグループやスプレッドシートへ共有・蓄積する</strong><br>整形された日報を社内LINEへ貼るだけでも即戦力になります。慣れてきたら、LINEのボイスメッセージ送信をトリガーに、GAS（Google Apps Script）とAI APIでスプレッドシートへ自動保存する完全自動化へ発展させられます。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！音声メモ→日報自動整形プロンプト例</h2>
+        <p class="mb-4">ChatGPT・Claude・Geminiに以下のプロンプトを設定しておき、音声入力で吹き込んだメモを貼り付けるだけで、そのまま社長やお客様への報告にも使える日報に整います。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 役割
+あなたは、住宅工務店の現場管理に詳しい事務アシスタントです。
+
+# 目的
+以下の【音声メモ】から、社内共有用の「現場日報」を分かりやすく整理してください。
+
+# ルール
+- 音声入力特有の誤変換（例：配筋→拝金、養生→幼女、墨出し→炭出し など）は建築・施工管理の文脈に合わせて正しく修正してください。
+- 情報がない項目は推測で書かず「記載なし」としてください。
+- 話し言葉を丁寧で簡潔な箇条書きに直してください。
+
+# 出力フォーマット
+【現場名】
+【日付・天気・稼働人数】
+【本日の作業内容】
+・
+【明日の予定・手配事項】
+・
+【懸念点・お客様からのご要望】
+・
+【管理者への要確認アクション】（あれば1行で強調）
+
+# 音声メモ
+（ここにスマホの音声入力で話した内容をそのまま貼り付け）</pre>
+        </div>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 現場で定着させるための注意点（誤変換・話し方の型）</h2>
+        <p class="mb-4">音声日報をスムーズに浸透させるために、現場でつまずきやすい3つのポイントを事前に押さえておきましょう。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>周囲の騒音が大きい場所を避ける</strong>：電動工具が動いている最中は音声認識の精度が落ちます。片付けが終わって軽トラや社用車に乗った直後の「静かな1分間」を定位置にすると、認識精度が一気に上がります。</li>
+          <li><strong>専門用語の辞書をプロンプトに少し足す</strong>：地域特有の言い回しや、貴社でよく使う建材名・協力業者名がある場合は、プロンプトに3〜5個だけ追記しておくと誤変換がほぼゼロになります。</li>
+          <li><strong>最初は「社長・現場監督」から始めて手本を見せる</strong>：職人さんへいきなり「今日から音声で送って」と頼むと抵抗感が出ます。まずは社長や監督が1週間使ってみて「1分で終わった、楽だった」と実演してから広げると自然に定着します。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">約3年半で約1,200件の現場を担当していた頃も、200社超の導入支援に携わってきた中でも、日報が続かない理由はいつも同じでした。現場は1分1秒変化し、1日体を動かして疲れて帰社してからパソコンや紙に細かい入力を求める仕組みは必ず定着しません。結果「異常なし」の1行だけになり、大切な気づきが埋もれてしまいます。AIだけで完結させようとせず、今あるLINEやスマホの音声入力にAI整形を小さく足し、裏側だけGASでスプレッドシートへつなぐ形なら、現場の人は車に乗る前の1分でしゃべるだけ。「あの配管、少し錆びてたよ」というひと言が残るようになると、追加工事の提案やクレーム予防につながる会社の資産へ変わります。まずは今日の帰り道に1回試してみてください。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>紙やPC手打ちの日報は残業の原因になるうえ、疲れた状態では記録の質が下がりやすい</li>
+          <li>スマホの音声入力＋AI整形なら、現場出発前の1分間で書式の整った日報が完成する</li>
+          <li>話す順番を「現場・今日・明日・懸念点」の4点セットに決めると、抜け漏れなく報告できる</li>
+          <li>蓄積された日報データをAIで振り返れば、次の現場の工程計画や見積精度アップにも活かせる</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 関西弁や方言混じりでしゃべってもAIは理解してくれますか？</p>
+            <p class="text-wa-text text-base m-0">はい、最近のAIは方言や砕けた話し言葉の認識精度が非常に高く、文脈をくみ取ってきれいな標準語の日報へ自然に直してくれます。無理にかしこまって話す必要はありません。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 新しい専用アプリを職人全員のスマホに入れる必要はありますか？</p>
+            <p class="text-wa-text text-base m-0">いいえ、普段使っているLINEやスマホ標準の音声入力だけでも始められます。LINEのボイスメッセージをAIが自動文字起こししてスプレッドシートへ転記する仕組みを作れば、職人側の操作はLINEだけで完結します。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. お施主様向けの「進捗報告LINE」も同時に作れますか？</p>
+            <p class="text-wa-text text-base m-0">はい、プロンプトに「社内用日報とは別に、お施主様へ送る丁寧な進捗報告文（150字程度）も作って」と1行足すだけで、現場写真に添える顧客連絡文まで同時に生成できます。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="006-field-attendance-app.html" class="text-wa-brand hover:underline">職人の移動時間を30%削減する「出面管理アプリ」の作り方</a></li>
+            <li><a href="021-task-management.html" class="text-wa-brand hover:underline">現場監督の「言ったつもり」をなくすタスク管理術</a></li>
+            <li><a href="030-electronic-contract.html" class="text-wa-brand hover:underline">電子契約の導入で印紙代と郵送コストをゼロにする</a></li>
+            <li><a href="../gas.html" class="text-wa-brand hover:underline">【無料】工務店向けGoogle（GAS）業務自動化事例を見る</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">住宅・リフォームの施工管理として約3年半で約1,200件の現場を担当した後、建築系SaaSの200社超の導入支援に携わってきた。エンジニア未経験からAIを使ってGASやGoogleマップ・スプレッドシート連携、現場向けWebツールを自ら構築。「裏側はしっかりつなぎ、現場が触る画面は迷わず・負担なく」を設計基準に、今ある環境へ小さく足す中小工務店向けAI・自動化を伴走支援。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">貴社の現場に合わせた「音声日報の仕組み」を一緒に作りませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、LINEやGoogleスプレッドシートを活用した音声日報・自動保存の仕組みづくりを伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -139,38 +281,33 @@
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>

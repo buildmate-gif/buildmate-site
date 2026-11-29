@@ -13,13 +13,13 @@
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../theme-a2.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>見積書作成のミスをAIチェックで防ぐ方法 | BuildMate</title>
+    <title>見積書作成のミスをAIチェックで防ぐ方法｜工務店の拾い漏れ・原価割れ対策 | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/024-estimate-ai-check.html">
-    <meta name="description" content="見積書の数字ミスは、会社の信頼を一瞬で失わせます。単価の入力ミス、数量の計算間違い、項目の抜け漏れ——ベテランでも疲弊した状態ではミスは起きます。しかし、チェックに時間をかけすぎると提出が遅れて機会を">
+    <meta name="description" content="工務店・リフォーム会社の見積書で起きやすい単価ミス・数量間違い・拾い漏れ・原価割れを、ChatGPTやClaude等のAIチェックで防ぐ実践手順とコピペ用プロンプトを元・施工管理が解説します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="見積書作成のミスをAIチェックで防ぐ方法 | BuildMate">
-    <meta property="og:description" content="見積書の数字ミスは、会社の信頼を一瞬で失わせます。単価の入力ミス、数量の計算間違い、項目の抜け漏れ——ベテランでも疲弊した状態ではミスは起きます。しかし、チェックに時間をかけすぎると提出が遅れて機会を">
+    <meta property="og:title" content="見積書作成のミスをAIチェックで防ぐ方法｜工務店の拾い漏れ・原価割れ対策 | BuildMate">
+    <meta property="og:description" content="工務店・リフォーム会社の見積書で起きやすい単価ミス・数量間違い・拾い漏れ・原価割れを、AIチェックで防ぐ実践手順とコピペ用プロンプトを解説します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/024-estimate-ai-check.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -39,15 +39,15 @@
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "見積書作成のミスをAIチェックで防ぐ方法", "datePublished": "2025-12-25", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/024-estimate-ai-check.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "見積書作成のミスをAIチェックで防ぐ方法｜工務店の拾い漏れ・原価割れ対策", "datePublished": "2025-12-25", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/024-estimate-ai-check.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -68,8 +68,8 @@
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -79,53 +79,191 @@
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>見積書作成のミスをAIチェックで防ぐ方法</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>見積書作成のミスをAIチェックで防ぐ方法</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">AI活用</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">見積書作成のミスを<wbr>AIチェックで<wbr>防ぐ方法</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>見積書の数字ミスは、会社の信頼を一瞬で失わせます。単価の入力ミス、数量の計算間違い、項目の抜け漏れ——ベテランでも疲弊した状態ではミスは起きます。しかし、チェックに時間をかけすぎると提出が遅れて機会を逃す。このジレンマを抱えている会社は多いはずです。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">AIを「もう一人の目」として使う</h2>
-<p>作成した見積書をAIに読み込ませ、「過去の類似工事と比べて、単価や数量に不自然な箇所はないか確認して」と指示します。AIは過去データとの乖離を検知し、「この項目の単価が他の工事より30%高い」といった指摘を返してくれます。</p>
-<ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/80 bg-wa-bg p-4 rounded-lg">
-<li>金額の桁違いや計算式のエラーを自動検出</li>
-<li>よく使う項目のチェックリストをAIに管理させる</li>
-<li>提出前の最終確認をAIに任せることで、人的ミスを大幅削減</li>
-</ul>
-<p>ミスをゼロにすることと、スピードを上げること。AIはこの両立を可能にします。</p>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="001-ai-cost-reduction.html" class="text-wa-brand hover:underline">月8万円の削減！工務店がAI導入で最初にやるべき3つのこと</a></li>
-      <li><a href="015-subsidy-chatgpt.html" class="text-wa-brand hover:underline">補助金申請の書類作成をChatGPTで半自動化する方法</a></li>
-      <li><a href="035-seo-for-koumuten.html" class="text-wa-brand hover:underline">工務店ホームページのSEO対策、AIならここまでできる</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">AI活用</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">見積書作成のミスを<wbr>AIチェックで<wbr>防ぐ方法</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2025.12.25（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">「夜遅くに見積書を仕上げた翌日、拾い漏れに気づいて冷や汗をかいた」——そんな経験はありませんか？</p>
+        <p class="mb-4">工務店やリフォーム会社にとって、見積書の数字ミスは<strong>粗利の減少だけでなく、お施主様からの信頼を一瞬で損なう大きなリスク</strong>です。単価の桁違い、数量の転記ミス、養生費や諸経費の拾い漏れ、付帯工事の抜けなど、どれほど経験のあるベテランでも、現場から疲れて戻った夜間の作業では見落としが起きます。</p>
+        <p class="mb-8">かといって、毎回2重・3重の目視チェックに時間をかけていては提出が遅れ、他社へ商談が流れてしまいます。そこで効果を発揮するのが、ChatGPT・Claude・Geminiなどの生成AIを<strong>「提出前のもう一人の目（一次チェック担当）」</strong>として組み込む運用です。この記事では、明日からすぐ試せる見積書AIチェックの具体手順と、そのまま使えるプロンプトを解説します。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. 工務店の見積書で起きやすい「4大ミス」とAIが得意な領域</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. AIを「もう一人の目」にする4ステップ手順</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！見積書AIチェック用プロンプト例</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 現場で失敗しないための注意点（個人情報・最終判断）</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. 工務店の見積書で起きやすい「4大ミス」とAIが得意な領域</h2>
+        <p class="mb-4">見積書のミスは、人間の「思い込み」や「前回の見積データの使い回し」から発生します。AIは感情や疲労に左右されず、膨大な明細行を数秒で突き合わせられるため、以下の4つのチェックと抜群に相性が良いのが特徴です。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">起きやすいミス</th>
+                <th class="border border-wa-border p-3 text-left">現場での典型パターン</th>
+                <th class="border border-wa-border p-3 text-left">AIチェックでの検知例</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">拾い漏れ・付帯工事抜け</td>
+                <td class="border border-wa-border p-3">解体・廃材処分・養生・足場・諸経費を入れ忘れる</td>
+                <td class="border border-wa-border p-3">工事種別から「通常セットで必要な項目」の欠落を一覧指摘</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">単価・数量の異常値</td>
+                <td class="border border-wa-border p-3">0が1つ足りない、mと㎡を取り違える、過去単価のまま</td>
+                <td class="border border-wa-border p-3">他項目や標準相場と比べて不自然な単価・単位をハイライト</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">計算・整合性ズレ</td>
+                <td class="border border-wa-border p-3">小計の範囲漏れ、値引きの二重適用、仕様書との食い違い</td>
+                <td class="border border-wa-border p-3">明細合計と表紙金額の不一致、仕様メモとの矛盾を検出</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">原価割れ・粗利率低下</td>
+                <td class="border border-wa-border p-3">値引き調整の末、目標粗利率を割り込んでいる</td>
+                <td class="border border-wa-border p-3">実行予算と比較し、粗利が薄い工種を警告</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. AIを「もう一人の目」にする4ステップ手順</h2>
+        <p class="mb-4">高額な専用積算ソフトを買い直す必要はありません。いま使っているExcelやスプレッドシートの見積書をそのまま活かして、次の4ステップでチェック体制を作れます。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：お施主様の個人情報を伏せる</strong><br>見積書をAIへ渡す前に、お施主様の氏名・住所・電話番号は「A様邸」などに置き換えます（または社名・住所のヘッダーを除いた明細部分だけをコピーします）。</li>
+          <li><strong>ステップ2：明細データと「工事の前提メモ」を一緒に渡す</strong><br>明細の表（CSVやExcelの表コピー）だけでなく、「築30年木造2階建て・外壁塗装＋屋根カバー工法・足場あり」のように工事の前提を3行ほど添えると、拾い漏れの検知精度が一気に上がります。</li>
+          <li><strong>ステップ3：チェック専用プロンプトでAIに検査させる</strong><br>「抜け漏れ」「単位・桁ミス」「仕様との矛盾」「お施主様から質問されそうな分かりにくい表現」の4観点で点検させます。</li>
+          <li><strong>ステップ4：指摘リストを見て人間が最終判断する</strong><br>AIが返してきた5〜10件の指摘を確認し、意図的な省略ならスルー、本当のミスだけ見積書を直して提出します。慣れれば1件あたり<strong>3〜5分</strong>で終わります。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！見積書AIチェック用プロンプト例</h2>
+        <p class="mb-4">以下の文章をChatGPT・Claude・Geminiに貼り付け、末尾に【工事の前提】と【見積明細】を入れて送信するだけで、すぐに一次チェックが動きます。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 役割
+あなたは、住宅リフォーム・新築の施工管理と積算に精通したベテラン工務店チェック担当です。
+
+# 目的
+以下の【工事の前提】と【見積明細】を突き合わせ、提出前に必ず確認すべきミスや抜け漏れを洗い出してください。
+
+# チェック観点（4項目）
+1. 拾い漏れリスク：この工事内容なら通常含まれるべき項目（養生・解体・廃材処分・仮設足場・諸経費・付帯工事など）が抜けていないか
+2. 単価・数量・単位の違和感：桁違い、一式の多用、単位（m / ㎡ / 箇所）の不自然な点がないか
+3. 記載の整合性：工事前提メモと矛盾する記載、前案件のコピペ残りと思われる表現がないか
+4. お施主様目線の補足点：「ここは質問されそう」「理由を一言添えた方が親切」な項目
+
+# 出力形式
+重要度（高・中・低）をつけて箇条書きで整理し、最後に「そのまま見積書に添えられるお施主様向けの丁寧な補足メモ」を3行以内で提案してください。
+
+# 工事の前提
+（例：築25年木造戸建て、キッチン交換＋LDKクロス貼替、住みながらの工事）
+
+# 見積明細
+（ここにExcelやスプレッドシートの明細を貼り付け）</pre>
+        </div>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 現場で失敗しないための注意点（個人情報・最終判断）</h2>
+        <p class="mb-4">AIチェックは非常に頼もしい反面、現場で安全に定着させるためには次の3つのルールを守ることが大切です。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>AIの計算結果を鵜呑みにしない</strong>：足し算・掛け算の正確な集計は必ずExcelやスプレッドシートの関数（SUM関数など）で行い、AIには「抜け漏れ・異常値・表現の違和感」のチェックを任せる役割分担がベストです。</li>
+          <li><strong>個人情報・協力業者の機密単価の扱い</strong>：無料版のAIを使う場合は「学習オフ設定」を確認し、そもそも個人名や住所を入れずに明細だけ渡す運用を徹底します。</li>
+          <li><strong>自社の「よくあるミスリスト」を育てる</strong>：過去に実際に起きた拾い漏れ（例：給排水の移設費、既存器具の処分費など）をプロンプトに3〜5個書き足していくと、自社専用の最強チェックリストに育ちます。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">元・施工管理として約1,200件の現場に関わってきた実感として、見積ミスが一番怖いのは「着工してから拾い漏れに気づき、お施主様に言い出せず自社が赤字をかぶる」パターンです。200社超の導入支援でも、ミスをなくそうと高機能な積算ソフトを入れたものの、操作が重くて結局いつものExcelに戻ってしまった姿を何度も見てきました。大切なのは高額なソフトを買い直すことではなく、今ある見積書の流れを崩さずに、提出前の3分だけAIを「もう一人の目」として挟むことです。自社で起きやすい抜け漏れを言語化してチェック項目に足していくだけで、夜の不安と原価割れリスクは確実に減らせます。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>見積書の拾い漏れ・単価ミス・整合性ズレは、提出前の「3分AIチェック」で大幅に防げる</li>
+          <li>正確な計算はExcel/スプレッドシートの関数、抜け漏れ・異常値検知はAIと役割分担するのが鉄則</li>
+          <li>個人情報を伏せた明細＋工事の前提3行をプロンプトに貼るだけで、高額ソフトなしで今日から始められる</li>
+          <li>自社で過去に起きたミスをプロンプトに追記していくと、新人でもベテラン並みの精度でチェックできる</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 今使っているExcelの見積書フォーマットをそのまま使えますか？</p>
+            <p class="text-wa-text text-base m-0">はい、そのまま使えます。Excelの明細行を選択してコピーし、AIのチャット欄へ貼り付けるだけでチェックできます。PDF化した見積書をそのまま読み込ませることも可能です。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. AIに自社の見積データを入れて情報漏えいしませんか？</p>
+            <p class="text-wa-text text-base m-0">お施主様の氏名・住所・電話番号などを除いた「工種・数量・金額の明細だけ」を渡し、ChatGPTやClaudeの有料プランで「学習利用をオフ」に設定しておけば、安全に実務活用できます。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 実行予算との比較（粗利チェック）まで自動化できますか？</p>
+            <p class="text-wa-text text-base m-0">はい、GoogleスプレッドシートとGAS（Google Apps Script）を組み合わせれば、見積書と実行予算の差額から粗利率が基準を下回ったときに自動でアラートを出す仕組みも作れます。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="001-ai-cost-reduction.html" class="text-wa-brand hover:underline">月8万円の削減！工務店がAI導入で最初にやるべき3つのこと</a></li>
+            <li><a href="015-subsidy-chatgpt.html" class="text-wa-brand hover:underline">補助金申請の書類作成をChatGPTで半自動化する方法</a></li>
+            <li><a href="035-seo-for-koumuten.html" class="text-wa-brand hover:underline">工務店ホームページのSEO対策、AIならここまでできる</a></li>
+            <li><a href="../gas.html" class="text-wa-brand hover:underline">【無料】工務店向けGoogle（GAS）業務自動化事例を見る</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">元・施工管理として約1,200件の現場を経験後、建設向けクラウドの導入支援に200社超携わる。非エンジニアながら2024年秋から生成AIとGAS・API連携を実務に組み込み、使われない高額システムに頼らず「今ある環境で小さく試して定着させる」中小工務店向けのAI活用を伴走支援。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">自社仕様の「見積チェックの型」を一緒に作りませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、今お使いの見積書に合わせたAIチェック体制やGoogle自動化の設計を伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -139,38 +277,33 @@
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>

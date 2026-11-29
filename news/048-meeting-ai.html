@@ -13,13 +13,13 @@
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../theme-a2.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>会議時間を半分に。ファシリテーターとしてのAI活用 | BuildMate</title>
+    <title>会議時間を半分に。ファシリテーターとしてのAI活用｜工務店の朝礼・定例会議DX | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/048-meeting-ai.html">
-    <meta name="description" content="毎週の朝礼、月次の経営会議、現場の進捗確認——気づけば会議ばかりで、肝心の仕事が進まない。「会議のための会議」になっていると感じたことはありませんか。AIはファシリテーター（進行役）としても機能します">
+    <meta name="description" content="工務店の朝礼・現場進捗会議・月次経営会議が長引く原因を解消。AIをファシリテーター（進行役）にしてアジェンダ作成から1分議事録・ToDo抽出まで自動化する実践手順とプロンプトを解説します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="会議時間を半分に。ファシリテーターとしてのAI活用 | BuildMate">
-    <meta property="og:description" content="毎週の朝礼、月次の経営会議、現場の進捗確認——気づけば会議ばかりで、肝心の仕事が進まない。「会議のための会議」になっていると感じたことはありませんか。AIはファシリテーター（進行役）としても機能します">
+    <meta property="og:title" content="会議時間を半分に。ファシリテーターとしてのAI活用｜工務店の朝礼・定例会議DX | BuildMate">
+    <meta property="og:description" content="工務店の朝礼・現場進捗会議・月次経営会議が長引く原因を解消。AIをファシリテーター（進行役）にしてアジェンダ作成から1分議事録・ToDo抽出まで自動化する実践手順とプロンプトを解説します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/048-meeting-ai.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -39,15 +39,15 @@
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "会議時間を半分に。ファシリテーターとしてのAI活用", "datePublished": "2026-09-09", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/048-meeting-ai.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "会議時間を半分に。ファシリテーターとしてのAI活用｜工務店の朝礼・定例会議DX", "datePublished": "2026-09-09", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/048-meeting-ai.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -68,8 +68,8 @@
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -79,55 +79,189 @@
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>会議時間を半分に。ファシリテーターとしてのAI活用</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>会議時間を半分に。ファシリテーターとしてのAI活用</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">業務効率化</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">会議時間を<wbr>半分に<wbr>。<wbr>ファシリテーターと<wbr>しての<wbr>AI活用</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>毎週の朝礼、月次の経営会議、現場の進捗確認——気づけば会議ばかりで、肝心の仕事が進まない。「会議のための会議」になっていると感じたことはありませんか。AIはファシリテーター（進行役）としても機能します。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">会議前にAIがアジェンダを作る</h2>
-<p>「今週の議題：A現場の工程遅れの原因と対策、来月の人員配置、新規問い合わせ2件の対応方針」とAIに伝えるだけで、時間配分込みのアジェンダが完成します。これを参加者に事前共有しておくだけで、会議の密度が上がります。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">会議後の議事録も自動化</h2>
-<p>会議をスマホで録音し、AIに文字起こしさせます。その後「決定事項・ToDo・担当者・期限だけ抜き出して」と指示すれば、1分で議事録が完成。全員への共有もその場で完了します。</p>
-<ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/80 bg-wa-bg p-4 rounded-lg">
-<li>「何が決まったか」「誰が何をするか」が明確になる</li>
-<li>次回会議の冒頭に前回のToDoを確認する習慣が自然と生まれる</li>
-<li>参加できなかったメンバーへの情報共有がスムーズになる</li>
-</ul>
-<p>会議を短くすることが目的ではありません。同じ時間でより多くを決める会議にすることが目的です。AIはそのための強力な道具になります。</p>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="006-field-attendance-app.html" class="text-wa-brand hover:underline">職人の移動時間を30%削減する「出面管理アプリ」の作り方</a></li>
-      <li><a href="013-voice-daily-report.html" class="text-wa-brand hover:underline">紙の日報はもう古い？音声入力で終わらせる現場報告</a></li>
-      <li><a href="021-task-management.html" class="text-wa-brand hover:underline">現場監督の「言ったつもり」をなくすタスク管理術</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">業務効率化</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">会議時間を半分に。<wbr>ファシリテーターとしての<wbr>AI活用</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2026.09.09（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">「毎週1時間の工程会議をしているのに、結局『次回までに確認します』で終わり、現場の課題が前に進まない」——そんな会議に心当たりはありませんか？</p>
+        <p class="mb-4">毎週の朝礼、現場の進捗確認、月次の経営会議。社員5名の工務店で週1回・1時間の会議を開けば、それだけで<strong>月20時間分の人件費</strong>が消えています。にもかかわらず、議題が整理されないまま雑談や報告だけで時間が過ぎ、「会議のための会議」になってしまっているケースは少なくありません。</p>
+        <p class="mb-8">この状況を劇的に変えるのが、ChatGPTやClaudeなどの生成AIを<strong>「ファシリテーター（進行役）兼・書記」</strong>として会議の前後に入れる運用です。会議前の時間配分付きアジェンダ作成から、録音文字起こしを使った1分議事録・ToDo抽出までを自動化すれば、会議時間は半分になり、決まることは倍増します。この記事では、工務店の定例会議ですぐ使える手順とプロンプトを解説します。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. 工務店の会議が長引く原因と、AIファシリテーターの役割</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. 会議時間を半分にする「前・中・後」4ステップ運用</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！アジェンダ作成＆1分議事録プロンプト例</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 会議AI導入で失敗しないための注意点（録音同意・運用ルール）</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. 工務店の会議が長引く原因と、AIファシリテーターの役割</h2>
+        <p class="mb-4">会議がダラダラ長引く最大の原因は、「今日この場で何を決めるのか」が事前に共有されていないことと、「決まったことを誰がいつまでにやるか」が残っていないことです。AIを進行の補助に入れると、次のように変わります。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">会議のフェーズ</th>
+                <th class="border border-wa-border p-3 text-left">これまでの課題</th>
+                <th class="border border-wa-border p-3 text-left">AIファシリテーター導入後</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">会議前（準備）</td>
+                <td class="border border-wa-border p-3">議題メモがなく、社長の思いつき順に話が脱線する</td>
+                <td class="border border-wa-border p-3">3行のメモから時間配分・論点付きアジェンダを30秒で生成</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">会議中（進行）</td>
+                <td class="border border-wa-border p-3">メモ取りに追われ、議論に集中できない・結論が曖昧</td>
+                <td class="border border-wa-border p-3">スマホ録音に任せて全員が議論に集中。時間割通りに進行</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">会議後（議事録）</td>
+                <td class="border border-wa-border p-3">議事録作成に30〜60分かかり、共有が翌日以降になる</td>
+                <td class="border border-wa-border p-3">文字起こしから1分で「決定事項・ToDo・担当者・期限」を抽出</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">次回会議（振り返り）</td>
+                <td class="border border-wa-border p-3">前回決めたはずの宿題が忘れられ、同じ議論を繰り返す</td>
+                <td class="border border-wa-border p-3">前回のToDo一覧を冒頭3分で自動確認する習慣が定着</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. 会議時間を半分にする「前・中・後」4ステップ運用</h2>
+        <p class="mb-4">高価な会議専用システムは不要です。スマホの標準ボイスメモ（または文字起こしアプリ）とChatGPT・Claude・Geminiがあれば、次の4ステップで明日から導入できます。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：会議前日にAIで「時間配分付きアジェンダ」を作る</strong><br>「今週の議題：A現場の工程遅れ対策、来月の職人手配、新規問い合わせ2件の対応方針。全体30分で収めたい」とAIに伝えるだけで、各議題の持ち時間と「今日決めるゴール」が整理された進行表が完成します。これをLINEグループへ事前共有します。</li>
+          <li><strong>ステップ2：会議の冒頭3分で「前回のToDo」を確認する</strong><br>前回の議事録から抜き出したToDoリストを最初に読み上げ、「完了・進行中・遅れ」だけを確認します。これだけでやりっぱなしがなくなります。</li>
+          <li><strong>ステップ3：会議中はスマホで録音し、人間はメモを取らない</strong><br>テーブルの中央にスマホを置いて録音し、全員がホワイトボードや図面を見ながら議論に集中します。書記役を置かないことで、若手も発言しやすくなります。</li>
+          <li><strong>ステップ4：終了直後にAIで議事録を1分生成し、その場で共有する</strong><br>録音データの文字起こしテキストをAIへ貼り付け、「決定事項・ToDo・担当者・期限・次回持ち越し」だけを抜き出させます。確認してすぐLINEへ投稿すれば、欠席者への共有もその場で完了します。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！アジェンダ作成＆1分議事録プロンプト例</h2>
+        <p class="mb-4">会議後の文字起こしデータをChatGPTやClaudeに貼り付け、以下のプロンプトを使うだけで、現場がすぐ動ける議事録が1分で仕上がります。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT（会議後の1分議事録＆次回アジェンダ生成）</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 役割
+あなたは、工務店の定例会議を効率化する優秀なファシリテーター兼書記です。
+
+# 目的
+以下の【会議の文字起こし】を読み取り、社内LINEグループにそのまま貼って共有できる簡潔な議事録を作成してください。
+
+# 出力フォーマット
+1. 本日の決定事項（箇条書き・最大5項目）
+2. アクション一覧（表形式：誰が／何を／いつまでに）
+3. 未決事項・次回に持ち越すテーマ
+4. 次回会議のたたき台アジェンダ（30分想定の時間配分付き）
+
+# ルール
+- 雑談や重複した発言は省き、結論と行動だけを残すこと
+- 担当者や期限が発言内で決まっていなかった項目は「【要確認：担当・期限未定】」と明記すること
+- 専門用語や現場名の誤変換があれば文脈から自然に補正すること
+
+# 会議の文字起こし
+（ここに録音から文字起こししたテキストを貼り付け）</pre>
+        </div>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 会議AI導入で失敗しないための注意点（録音同意・運用ルール）</h2>
+        <p class="mb-4">録音とAI文字起こしを社内へ定着させる際は、心理的な抵抗やセキュリティ面の不安を先に解消しておくことが大切です。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>「監視のためではなく、議事録をなくすため」と最初に伝える</strong>：いきなり録音を始めると社員が身構えて発言が減ります。「メモ係の負担をなくし、会議を30分で終わらせるために録音する」と目的を共有してから始めましょう。</li>
+          <li><strong>お施主様との打ち合わせは必ず事前許可を取る</strong>：社内会議だけでなく施主打ち合わせでもAI議事録は絶大な効果（「言った・言わない」防止）がありますが、必ず冒頭で「正確な記録を残すため録音してもよろしいでしょうか」と承諾を得てください。</li>
+          <li><strong>AIの誤変換（施主名・金額・品番）だけは1分で目視チェック</strong>：建築用語や人名は音声認識で誤変換されやすいため、LINE共有前に「固有名詞・金額・日付」の3点だけをさっと確認してから配信します。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">非エンジニアの私自身、2024年秋から生成AIを実務に取り入れ、会議や商談の録音データから文字起こし・AI要約・社内向けの教育ナレッジ化までを一連の流れで仕組み化してきました。その実感として言えるのは、会議を短くすること自体がゴールではなく、「誰が・何を・いつまでに動くか」を正確に言語化して現場へ早く戻れるようにすることが本来の目的だということです。高価な会議専用システムを入れる必要はありません。今あるスマホの録音とAIで小さく試すだけで、「前回あれどうなった？」という不毛なやり取りが消え、残った記録がそのまま新人教育や引き継ぎの資産に変わります。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>会議前にAIで「時間配分＋ゴール付きアジェンダ」を作るだけで、脱線とダラダラ進行が激減する</li>
+          <li>会議中はスマホ録音に任せてメモ取りをやめることで、全員が議論に集中できる</li>
+          <li>終了後1分で「決定事項・ToDo・担当者・期限」を抽出し、その場でLINE共有すれば抜け漏れを防げる</li>
+          <li>次回会議の冒頭3分で前回ToDoを確認する習慣がつき、決めたことが確実に実行される組織になる</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 対面会議の録音・文字起こしにはどのツールを使うのが簡単ですか？</p>
+            <p class="text-wa-text text-base m-0">iPhoneなら標準のボイスメモ（iOSの文字起こし機能）やNotta・PLAUD NOTE、AndroidならGoogleレコーダーが手軽です。オンライン会議（Zoom・Google Meet）なら標準の自動文字起こしやGeminiのメモ生成機能が使えます。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 現場用語や方言が多くてもAIは正確に議事録にしてくれますか？</p>
+            <p class="text-wa-text text-base m-0">文字起こし段階では多少の誤変換が出ますが、ChatGPTやClaudeへ渡す際に「工務店の工程会議の文字起こしです」と伝えるだけで、前後の文脈から建築用語をかなり正確に補正して議事録へ整えてくれます。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 議事録から抽出したToDoをタスク管理表へ自動登録することもできますか？</p>
+            <p class="text-wa-text text-base m-0">はい、GoogleスプレッドシートやGoogleカレンダーとGASを連携させれば、決まったToDoの期限前日に担当者へ自動でリマインド通知を飛ばす仕組みも作れます。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="006-field-attendance-app.html" class="text-wa-brand hover:underline">職人の移動時間を30%削減する「出面管理アプリ」の作り方</a></li>
+            <li><a href="013-voice-daily-report.html" class="text-wa-brand hover:underline">紙の日報はもう古い？音声入力で終わらせる現場報告</a></li>
+            <li><a href="021-task-management.html" class="text-wa-brand hover:underline">現場監督の「言ったつもり」をなくすタスク管理術</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">元・施工管理として約1,200件の現場を経験後、建設向けクラウドの導入支援に200社超携わる。非エンジニアながら2024年秋から生成AIとGAS・API連携を実務に組み込み、使われない高額システムに頼らず「今ある環境で小さく試して定着させる」中小工務店向けのAI活用を伴走支援。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">貴社の定例会議・打ち合わせ議事録をAIで仕組み化しませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、録音→AI議事録→LINE共有・タスク管理まで一気通貫の運用設計を伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -141,38 +275,33 @@
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>

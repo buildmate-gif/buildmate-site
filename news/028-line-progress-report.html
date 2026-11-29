@@ -15,11 +15,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>「施主様向けLINE」で満足度を高める進捗報告のコツ | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/028-line-progress-report.html">
-    <meta name="description" content="工事中、お客様が一番不安に感じるのは「今どんな状態なのかわからない」という瞬間です。問い合わせをするのも気が引ける。でも気になって仕方がない。この不安を解消するだけで、完成後の満足度は大きく変わります">
+    <meta name="description" content="工務店・リフォーム会社の工事中における「施主様向けLINE」進捗報告のコツを解説。現場写真1枚とAIで作る分かりやすいひと言コメントの実践手順、コピペ用プロンプト、運用ルールを紹介します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
     <meta property="og:title" content="「施主様向けLINE」で満足度を高める進捗報告のコツ | BuildMate">
-    <meta property="og:description" content="工事中、お客様が一番不安に感じるのは「今どんな状態なのかわからない」という瞬間です。問い合わせをするのも気が引ける。でも気になって仕方がない。この不安を解消するだけで、完成後の満足度は大きく変わります">
+    <meta property="og:description" content="工務店・リフォーム会社の工事中における「施主様向けLINE」進捗報告のコツを解説。現場写真1枚とAIで作る分かりやすいひと言コメントの実践手順とコピペ用プロンプトを紹介します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/028-line-progress-report.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -39,15 +39,15 @@
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "「施主様向けLINE」で満足度を高める進捗報告のコツ", "datePublished": "2026-07-25", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/028-line-progress-report.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "「施主様向けLINE」で満足度を高める進捗報告のコツ", "datePublished": "2026-07-25", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/028-line-progress-report.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -68,8 +68,8 @@
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -79,55 +79,186 @@
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>「施主様向けLINE」で満足度を高める進捗報告のコツ</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>「施主様向けLINE」で満足度を高める進捗報告のコツ</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">アフター</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">「施主様向けLINE」で<wbr>満足度を<wbr>高める進捗報告のコツ</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>工事中、お客様が一番不安に感じるのは「今どんな状態なのかわからない」という瞬間です。問い合わせをするのも気が引ける。でも気になって仕方がない。この不安を解消するだけで、完成後の満足度は大きく変わります。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">写真1枚＋ひと言が信頼を作る</h2>
-<p>進捗報告に必要なのは、長い文章ではありません。現場の写真1枚と、その日の工事内容をひと言添えるだけで十分です。しかしこの「ひと言」を毎日考えるのが意外と手間で、続かなくなる現場監督も多いです。</p>
-<p>AIを使えば、写真の内容を説明するだけで気の利いたコメントが自動生成されます。「今日は断熱材を入れました。これで冬も暖かく、夏も涼しい快適な空間になります」といった、素人にも伝わる説明文が数秒で完成します。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">続けることで生まれる副次効果</h2>
-<ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/80 bg-wa-bg p-4 rounded-lg">
-<li>お客様からの突然の電話問い合わせが減り、現場監督の集中が途切れにくくなる</li>
-<li>完成引き渡し時に「工事の記録」としてまとめてプレゼントできる</li>
-<li>お客様がSNSで施工の様子をシェアしてくれることがある</li>
-</ul>
-<p>毎日でなくてもかまいません。週3回でも、節目の工程ごとでも。「この会社は丁寧だ」という印象は、小さな積み重ねから生まれます。</p>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="002-afterservice-letter.html" class="text-wa-brand hover:underline">「売りっぱなし」と言わせない。AIで書く心のこもった手紙術</a></li>
-      <li><a href="008-claim-to-asset.html" class="text-wa-brand hover:underline">クレームを資産に変える！アフターメンテナンスの自動化戦略</a></li>
-      <li><a href="023-newsletter-30min.html" class="text-wa-brand hover:underline">ニュースレター作成時間を3日から30分に短縮する技</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">アフター</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">「施主様向けLINE」で<wbr>満足度を高める<wbr>進捗報告のコツ</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2026.07.25（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">工事中、お施主様が一番不安に感じるのは「今、わが家がどんな状態なのか分からない」という沈黙の時間です。</p>
+        <p class="mb-4">「忙しそうだから電話で聞くのは気が引ける。でも予定通り進んでいるのか気になって仕方がない」——新築でもリフォームでも、お施主様は常にこうした小さな不安を抱えています。この不安を先回りして解消するだけで、引き渡し時の満足度や「この会社に頼んでよかった」という口コミ評価は大きく変わります。</p>
+        <p class="mb-8">とはいえ、現場監督が毎日長文の報告書を書くのは現実的ではありません。必要なのは<strong>「現場写真1〜2枚＋専門用語を使わないひと言」</strong>をLINEで届けること。さらにその「ひと言」をAIに数秒で作らせる運用にすれば、1現場あたり1分で完了し、結果としてお施主様からの突然の確認電話も減らせます。この記事では、現場が無理なく続けられるLINE進捗報告の型とプロンプトを解説します。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. 進捗報告を「写真1枚＋ひと言」にすると生まれる4つの効果</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. 現場監督が1分で続けられるLINE報告4ステップ手順</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！現場メモ→お施主様向けLINE変換プロンプト例</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 現場トラブルを防ぐLINE運用の注意点（時間・既読・個人アカウント）</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. 進捗報告を「写真1枚＋ひと言」にすると生まれる4つの効果</h2>
+        <p class="mb-4">LINEでの定期的な進捗報告は、お施主様へのサービスにとどまらず、工務店側の業務負担を減らし将来の集客まで助けてくれる仕組みです。報告がない現場と比べると、以下のような差が生まれます。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">観点</th>
+                <th class="border border-wa-border p-3 text-left">連絡が節目だけの現場</th>
+                <th class="border border-wa-border p-3 text-left">LINE進捗報告を続ける現場</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">確認の電話対応</td>
+                <td class="border border-wa-border p-3">不安から突然の電話が増え、現場作業が中断</td>
+                <td class="border border-wa-border p-3">状況が見えているため不要な問い合わせが激減</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">見えない工程の安心感</td>
+                <td class="border border-wa-border p-3">壁を閉じると断熱材や配筋の丁寧さが伝わらない</td>
+                <td class="border border-wa-border p-3">隠れる前の写真が残り「丁寧な仕事」が可視化</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">引き渡し後の価値</td>
+                <td class="border border-wa-border p-3">完成後の写真しか残らない</td>
+                <td class="border border-wa-border p-3">LINEアルバムがそのまま「家づくりの記録」になる</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">口コミ・SNS波及</td>
+                <td class="border border-wa-border p-3">話題にするきっかけが少ない</td>
+                <td class="border border-wa-border p-3">お施主様が家族やSNSへ写真付きでシェアしやすい</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. 現場監督が1分で続けられるLINE報告4ステップ手順</h2>
+        <p class="mb-4">毎日送ろうと意気込むと必ず挫折します。<strong>「週2〜3回、または大きな工程の節目ごと」</strong>と決め、次の4ステップで型化するのが長続きの秘訣です。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：着工前に「公式LINE」または「施主様グループ」のルールを伝える</strong><br>「毎週火・金曜日の夕方に写真付きで進捗をお送りします」「ご返信は不要ですのでお気軽にご覧ください」と最初に伝えておくと、お施主様も返信の負担を感じず喜ばれます。</li>
+          <li><strong>ステップ2：現場巡回のついでに「ビフォー・施工中」を1〜2枚撮る</strong><br>綺麗に片付いた瞬間を狙わなくても構いません。基礎配筋、断熱材充填、下地ボード、キッチン搬入など「完成すると見えなくなる工程」ほどお施主様は喜びます。</li>
+          <li><strong>ステップ3：専門用語メモをAIへ音声入力し、優しい文章へ変換する</strong><br>「今日グラスウール充填完了。明日石膏ボード貼り」とスマホでAIに話すだけで、「今日は壁の中に断熱材をすき間なく入れました。冬も暖かく夏も涼しいお部屋の土台ができています」と暮らしのメリットに言い換えてくれます。</li>
+          <li><strong>ステップ4：写真と一緒に送信し、引き渡し時にアルバムとしてまとめる</strong><br>LINEのアルバム機能に写真を整理しておけば、引き渡し時に「工事の記録」としてそのまま思い出のプレゼントになり、アフター点検時の確認資料としても役立ちます。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！現場メモ→お施主様向けLINE変換プロンプト例</h2>
+        <p class="mb-4">スマホのChatGPTやClaudeアプリに以下のプロンプトを保存しておき、末尾の【今日の現場メモ】だけ音声入力で入れ替えれば、5秒でお施主様へ送れる文章が完成します。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 役割
+あなたは、地域密着の工務店で現場監督を務める親切で頼れる担当者です。
+
+# 目的
+以下の【今日の現場メモ】を、建築の専門知識がないお施主様にも分かりやすく安心してもらえるLINE進捗報告文（150〜200字）に変換してください。
+
+# 作成ルール
+- 専門用語は「暮らしにとってどんな良いことがあるか」に言い換える
+- 温かく丁寧な敬語を使い、読みやすいように適度に改行する
+- 次回の予定と「ご返信はお気遣いなく大丈夫です」の一言を添える
+- 絵文字は使わないか、使っても1〜2個までに抑える
+
+# 今日の現場メモ
+- 工事内容：LDKの壁に断熱材（グラスウール）を隙間なく施工完了。電気配線の仕込みも終了。
+- 次の予定：明後日から石膏ボードを貼っていく予定。
+- 補足：予定通り順調に進んでいる。</pre>
+        </div>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 現場トラブルを防ぐLINE運用の注意点（時間・既読・個人アカウント）</h2>
+        <p class="mb-4">LINEは手軽な反面、ルールを決めずに始めると担当者のプライベートが圧迫されたり、言った言わないの誤解が起きたりします。導入前に必ず次の3点を社内で統一してください。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>個人LINEではなく「LINE公式アカウント」または「社内複数名のグループ」を使う</strong>：担当者個人の1対1チャットにすると、担当者が休みの日や退職時に履歴が引き継げません。最低でも社長や事務スタッフが入ったグループ、またはLINE公式アカウントで運用しましょう。</li>
+          <li><strong>送信時間と返信対応時間を最初に宣言する</strong>：「ご連絡は平日の9時〜18時にお送りします。夜間のメッセージは翌営業日に確認します」と着工前に案内しておけば、深夜のやり取りを防げます。</li>
+          <li><strong>追加費用や仕様変更の合意はLINEの文章だけで流さない</strong>：雑談や進捗報告はLINEで軽快に行いつつ、金額が変わる追加工事や色・品番の最終決定は「確認書PDFを送信して『承知しました』の返信をもらう」など明確な証跡を残します。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">約1,200件の現場で施工管理をしていて一番もったいないと感じたのは、職人が見えない下地や断熱材を丁寧に仕上げているのに、壁を閉じてしまうとお施主様にその仕事ぶりが伝わらないことでした。また、200社超の導入支援を通じて確信しているのは、新しい専用アプリを現場に押し付けても定着しないということです。すでにみんなが使っているLINEとスマホの音声入力・AIを組み合わせ、「これなら1分で終わって確認電話も減る」と現場自身が楽さを実感できる形にすれば自然と続きます。工事中の安心感はそのまま「売った後」の信頼の土台になり、引き渡し後の点検や紹介にもつながっていきます。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>工事中のお施主様の不安を消すカギは、長文レポートではなく「写真1枚＋分かりやすいひと言」の継続</li>
+          <li>現場メモをAIに音声入力するだけで、専門用語を暮らしのメリットへ言い換えた報告文が数秒で作れる</li>
+          <li>LINE報告を続けることで、突然の確認電話が減り、引き渡し時の思い出アルバムやSNSシェアにもつながる</li>
+          <li>個人1対1を避けてグループ／公式アカウントを使い、対応時間帯を事前共有すれば現場の負担も増えない</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. LINEを使っていないご高齢のお施主様にはどう対応すればよいですか？</p>
+            <p class="text-wa-text text-base m-0">無理にLINEへ統一する必要はありません。メールやSMSで同じ文章を送るか、同居・近居のご家族と共有する、あるいは週に1度A4一枚に写真を印刷して現場ポストへ入れるだけでも同じ安心感を届けられます。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 工事が雨や資材遅れで予定通り進まなかった日は、報告しない方がよいですか？</p>
+            <p class="text-wa-text text-base m-0">むしろ遅れや変更があるときこそ早めに報告すべきです。「雨天のため安全と品質を優先し塗装を明日に順延しました」と誠実に伝えるだけで、不信感が安心感へ変わります。言い回しもAIに整えてもらうと角が立ちません。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 写真に現場の散らかりや職人の顔が写り込むのが心配です。</p>
+            <p class="text-wa-text text-base m-0">作業の区切りや清掃後に撮るのが基本ですが、職人の顔は事前に許可を得るか背中越しのカットにすると自然で好印象です。逆に「写真を撮る前提」になることで現場の整理整頓レベルも自然と上がります。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="002-afterservice-letter.html" class="text-wa-brand hover:underline">「売りっぱなし」と言わせない。AIで書く心のこもった手紙術</a></li>
+            <li><a href="008-claim-to-asset.html" class="text-wa-brand hover:underline">クレームを資産に変える！アフターメンテナンスの自動化戦略</a></li>
+            <li><a href="023-newsletter-30min.html" class="text-wa-brand hover:underline">ニュースレター作成時間を3日から30分に短縮する技</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">接客・営業の現場からキャリアを始め、約1,200件の建築・リフォーム現場で施工管理を経験。その後、建設向けSaaSで200社超の導入支援に携わってきた。非エンジニアながら2024年秋から生成AIとGASを実務で自ら構築・活用し、「中小工務店の『売った後』を、AIと業務改善で支える」を軸にBuildMateで伴走支援を提供。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">現場に負担をかけない「お施主様LINE報告の型」を作りませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、LINE公式アカウントの設計から現場監督がスマホ1分で使えるAI報告テンプレート作成までを伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -141,38 +272,33 @@
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>

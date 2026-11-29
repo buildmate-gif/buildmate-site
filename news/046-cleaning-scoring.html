@@ -15,11 +15,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>現場の清掃状況を画像解析でスコアリングしてみた | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/046-cleaning-scoring.html">
-    <meta name="description" content="「現場の整理整頓ができている会社は、仕事も丁寧」。これは業界の共通認識です。しかし清掃状況の管理は属人的になりがちで、現場監督によって基準がバラバラになることも少なくありません。AIを使えば、この評価">
+    <meta name="description" content="属人化しがちな建築現場の整理整頓・清掃チェックを、スマホ写真とAI画像解析で100点満点スコアリング！第三者的な客観評価で職人の自発的な美化意識とお施主様の信頼を高める実践手順とプロンプトを解説します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
     <meta property="og:title" content="現場の清掃状況を画像解析でスコアリングしてみた | BuildMate">
-    <meta property="og:description" content="「現場の整理整頓ができている会社は、仕事も丁寧」。これは業界の共通認識です。しかし清掃状況の管理は属人的になりがちで、現場監督によって基準がバラバラになることも少なくありません。AIを使えば、この評価">
+    <meta property="og:description" content="現場の写真をAIに送るだけで整理整頓を100点満点で採点・改善提案。感情的にならず現場美化と安全意識を高める画像解析スコアリングの実践法を解説します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/046-cleaning-scoring.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -39,15 +39,15 @@
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "現場の清掃状況を画像解析でスコアリングしてみた", "datePublished": "2026-10-11", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/046-cleaning-scoring.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "現場の清掃状況を画像解析でスコアリングしてみた", "datePublished": "2026-10-11", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/046-cleaning-scoring.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -68,8 +68,8 @@
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -79,54 +79,200 @@
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>現場の清掃状況を画像解析でスコアリングしてみた</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>現場の清掃状況を画像解析でスコアリングしてみた</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">DX</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">現場の清掃状況を<wbr>画像解析で<wbr>スコアリングしてみた</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>「現場の整理整頓ができている会社は、仕事も丁寧」。これは業界の共通認識です。しかし清掃状況の管理は属人的になりがちで、現場監督によって基準がバラバラになることも少なくありません。AIを使えば、この評価を客観的なスコアで可視化できます。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">写真を送るだけでAIが採点する</h2>
-<p>現場の写真をAIに送り、「工事現場の整理整頓状況を100点満点で評価して、改善点も教えて」と指示します。資材の散乱度・通路の確保・工具の管理状態といった観点でフィードバックが返ってきます。</p>
-<p>これをゲーム感覚で取り入れた工務店では、職人たちが自発的に清掃するようになったという事例があります。「今週は87点だった。来週は90点超えを目指す」という会話が現場で生まれ、安全意識も同時に高まりました。</p>
-<ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/80 bg-wa-bg p-4 rounded-lg">
-<li>週次でスコアを記録し、現場ごとの改善推移を可視化できる</li>
-<li>お客様への現場見学時に「清潔な現場」として自信を持って案内できる</li>
-<li>第三者的な評価なので、指摘されても感情的になりにくい</li>
-</ul>
-<p>整理整頓は安全管理の基本。小さな仕組みが、現場の文化を変えることがあります。</p>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="010-construction-dx-2026.html" class="text-wa-brand hover:underline">2026年問題に備える。建設DXの最初の一歩とは</a></li>
-      <li><a href="026-google-maps-route.html" class="text-wa-brand hover:underline">Googleマップ活用で現場へのルート作成を完全自動化</a></li>
-      <li><a href="034-near-miss-safety.html" class="text-wa-brand hover:underline">現場の「ヒヤリハット」情報を共有し安全意識を高める仕組み</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">DX</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">現場の清掃状況を<wbr>画像解析で<wbr>スコアリングしてみた</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2026.10.11（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">「現場がきれいな会社は、仕事も丁寧」——分かってはいるけれど、監督によって注意の基準がバラバラになっていませんか？</p>
+        <p class="mb-4">工務店やリフォーム会社にとって、現場の整理整頓・清掃（5S）は安全管理の基本であり、お施主様や近隣住民からの信頼を左右する「会社の顔」そのものです。ところが実際には、「A監督は細かいがB監督は甘い」と基準が属人化しやすく、口頭で注意すると「作業中なんだから仕方ないだろう」と職人さんとの間に気まずい空気が流れてしまうことも少なくありません。</p>
+        <p class="mb-8">そこで試してみたのが、<strong>スマホで撮った現場写真を生成AI（ChatGPT・Gemini・Claude等）に送って100点満点でスコアリングする運用</strong>です。AIという「感情のない第三者」が客観的に採点し、良い点と改善点を返してくれるため、指摘されても角が立ちにくく、ゲーム感覚で現場の美化意識が上がった事例も生まれています。本記事では、実際の採点基準と手順、すぐ使えるプロンプトを公開します。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. AI画像解析でチェックできる「現場清掃の5大観点」</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. スマホ写真1枚から始める！清掃スコアリングの4ステップ</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！現場清掃100点採点プロンプト例</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 現場の反発を防ぎ、楽しく定着させるための注意点</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. AI画像解析でチェックできる「現場清掃の5大観点」</h2>
+        <p class="mb-4">最新の画像認識対応AIに現場写真を渡すと、単なる「きれい・汚い」という主観ではなく、建築現場の安全・品質に直結する5つの観点で具体的な点数と理由を返してくれます。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">採点項目（配点）</th>
+                <th class="border border-wa-border p-3 text-left">AIが写真から見ているポイント</th>
+                <th class="border border-wa-border p-3 text-left">減点・改善指摘の例</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">通路・動線の確保（25点）</td>
+                <td class="border border-wa-border p-3">歩行スペースに障害物やコードが放置されていないか</td>
+                <td class="border border-wa-border p-3">「入口付近に延長コードと端材があり転倒リスクあり」</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">資材の整頓・仮置き（20点）</td>
+                <td class="border border-wa-border p-3">ボードや木材が壁際へ揃えて置かれているか</td>
+                <td class="border border-wa-border p-3">「立てかけた資材の角度が急で倒れる恐れあり」</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">工具・小物の管理（20点）</td>
+                <td class="border border-wa-border p-3">電動工具やビス箱が散乱せず所定位置にあるか</td>
+                <td class="border border-wa-border p-3">「脚立の上に工具が置かれたままで落下リスクあり」</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">養生・ゴミ分別（20点）</td>
+                <td class="border border-wa-border p-3">床養生のめくれや、ゴミ袋の溢れがないか</td>
+                <td class="border border-wa-border p-3">「養生テープの端が浮いており、つまずきやすい」</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">施主様見学の印象（15点）</td>
+                <td class="border border-wa-border p-3">今すぐお客様を案内しても恥ずかしくないか</td>
+                <td class="border border-wa-border p-3">「飲みかけのペットボトルが目立つ位置にある」</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. スマホ写真1枚から始める！清掃スコアリングの4ステップ</h2>
+        <p class="mb-4">専用のカメラや高価なAIシステムは不要です。普段使っているスマホと生成AIアプリだけで、次の4ステップで今日から試せます。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：撮影タイミングを「作業終了後の清掃直後」に統一する</strong><br>作業の真っ最中に撮ると散らかっていて当然なので、「毎週金曜の終業前」または「毎日17時の片付け後」など条件を揃えます。現場の入口から全体が見渡せる定点を1〜2アングル決めて撮るのがコツです。</li>
+          <li><strong>ステップ2：写真と「現在の工程」をAIに送る</strong><br>写真を添付し、「現在は木工事（ボード貼り）の終業後です」のように工程を1行添えて、後述の採点プロンプトを実行します。工程を伝えることで「解体中なのに満点基準で厳しく採点される」といったズレを防げます。</li>
+          <li><strong>ステップ3：スコアと「良かった点＋改善1点」を現場へ共有する</strong><br>AIが出した点数とフィードバックを現場のLINEグループへ共有します。「今週は84点！通路確保が満点でした。次はコードのまとめ方だけ直せば90点超えです」とポジティブに伝えると、職人のやる気に火がつきます。</li>
+          <li><strong>ステップ4：週次スコアをスプレッドシートへ記録し、現場見学の強みにする</strong><br>現場ごとの点数推移を記録しておけば、高得点を維持している現場を「モデル現場」として表彰したり、お施主様の現場見学時に「清潔で安全な現場づくり」の証拠として自信を持って案内できます。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！現場清掃100点採点プロンプト例</h2>
+        <p class="mb-4">ChatGPT・Gemini・Claudeのチャット画面に現場写真を添付し、以下のプロンプトをそのまま貼り付けて送信するだけで採点結果が返ってきます。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 役割
+あなたは、住宅建築・リフォーム現場の5S（整理・整頓・清掃・清潔・躾）と安全管理に詳しい現場評価アドバイザーです。
+
+# 目的
+添付した現場写真をもとに、清掃・整理整頓の状況を100点満点で客観的にスコアリングし、現場のモチベーションが上がるフィードバックを作成してください。
+
+# 現在の工程・状況
+（例：木造戸建てリフォーム／大工造作工事・終業後の清掃完了時）
+
+# 採点基準（合計100点）
+1. 通路・動線の確保（25点）
+2. 資材の整頓・仮置き（20点）
+3. 工具・小物の管理（20点）
+4. 養生・ゴミ分別（20点）
+5. お施主様が今見学に来ても安心できる印象（15点）
+
+# 出力形式
+- 総合スコア：〇〇点 / 100点
+- 項目別スコアと短い理由（箇条書き）
+- 特に素晴らしい点（必ず2つ具体的に褒める）
+- 次回90点以上を目指すためのワンポイント改善（最重要の1〜2点だけ）
+
+# トーン
+厳しく叱責するのではなく、職人の丁寧な仕事を労いつつ前向きに改善を促すトーンにしてください。</pre>
+        </div>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 現場の反発を防ぎ、楽しく定着させるための注意点</h2>
+        <p class="mb-4">AIスコアリングは使い方を誤ると「監視・減点ツール」と受け止められてしまいます。現場の文化を良い方向へ変えるために、次の3点を大切にしましょう。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>点数で罰則をつけない（ゲーム感覚・加点方式にする）</strong>：「70点以下はペナルティ」ではなく、「90点以上を3週連続達成したら差し入れ」「月間ベスト現場を表彰」など、前向きな仕組みにすると職人同士で「来週は90点超えよう」と自然な会話が生まれます。</li>
+          <li><strong>改善指摘は一度に1〜2個だけに絞る</strong>：AIが5個も6個も細かい指摘を出してきたら、現場へ共有するのは最も安全に関わる1〜2個だけにしましょう。小さな成功体験を積む方が長続きします。</li>
+          <li><strong>人物の顔やお施主様の個人情報が写らないように撮る</strong>：作業中の職人さんの顔や、施主様の表札・私物・図面の個人名などが写り込まない構図で撮影し、安全に画像解析を活用してください。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">約3年半で約1,200件の現場を回っていた頃から、整理整頓が行き届いた現場ほど工具を探すムダが減って作業効率も上がり、結果的にクレームや事故も少ないと実感してきました。ただ、監督が口うるさく「片付けろ」と言い続けるのはお互いにしんどく、基準も人によってブレがちです。「AIに採点させたら87点だったよ、あと養生テープの端だけ直せば95点らしい」と笑いながら伝えられるだけで、現場の空気は驚くほど良くなります。200社超の導入支援に携わって痛感したのは、現場に新しい管理作業を増やすと続かないということ。現場の人は終業後に普段通り写真を1枚撮って送るだけにし、採点やスプレッドシートへの記録は裏側でAIとGASに任せる——今あるGoogle環境やLINEに小さく足す形なら、負担なく現場美化が定着していきます。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>属人化しやすい現場の清掃チェックは、スマホ写真＋AI画像解析で客観的な100点スコアに可視化できる</li>
+          <li>AIという第三者評価を挟むことで、指摘されても感情的になりにくく現場の空気が保てる</li>
+          <li>撮影タイミングと採点基準（5大観点）を揃えるだけで、高額システムなしに今日から試せる</li>
+          <li>減点・罰則ではなくゲーム感覚で取り入れることで、職人の自発的な美化意識と安全意識が高まる</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 無料版のChatGPTやGeminiでも写真の採点はできますか？</p>
+            <p class="text-wa-text text-base m-0">はい、無料版でも画像添付による採点は試せます。ただし1日の画像アップロード枚数に制限があるため、複数の現場で毎週運用する場合は有料プラン（月額3,000円前後）にするとストレスなく続けられます。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 同じ写真でも毎回点数が大きくブレたりしませんか？</p>
+            <p class="text-wa-text text-base m-0">「100点満点で採点して」とだけ頼むとブレますが、この記事のプロンプトのように「5つの項目と配点（25点・20点…）」を明確に指定すると、評価の安定感が大きく高まります。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 現場写真をGoogleドライブにアップするだけで自動採点・記録できますか？</p>
+            <p class="text-wa-text text-base m-0">はい、Googleドライブ・GAS（Google Apps Script）・AI APIを組み合わせれば、フォルダに写真を入れるだけで自動採点し、スプレッドシートへ点数推移を記録する仕組みも構築可能です。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="010-construction-dx-2026.html" class="text-wa-brand hover:underline">2026年問題に備える。建設DXの最初の一歩とは</a></li>
+            <li><a href="026-google-maps-route.html" class="text-wa-brand hover:underline">Googleマップ活用で現場へのルート作成を完全自動化</a></li>
+            <li><a href="034-near-miss-safety.html" class="text-wa-brand hover:underline">現場の「ヒヤリハット」情報を共有し安全意識を高める仕組み</a></li>
+            <li><a href="../gas.html" class="text-wa-brand hover:underline">【無料】工務店向けGoogle（GAS）業務自動化事例を見る</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">住宅・リフォームの施工管理として約3年半で約1,200件の現場を担当した後、建築系SaaSの200社超の導入支援に携わってきた。エンジニア未経験からAIを使ってGASやGoogleマップ・スプレッドシート連携、現場向けWebツールを自ら構築。「裏側はしっかりつなぎ、現場が触る画面は迷わず・負担なく」を設計基準に、今ある環境へ小さく足す中小工務店向けAI・自動化を伴走支援。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">貴社仕様の「現場美化・品質チェックのAI活用」を一緒に作りませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、スマホ写真とAI・Googleツールを使った現場管理・品質向上の仕組みづくりを伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -140,38 +286,33 @@
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>

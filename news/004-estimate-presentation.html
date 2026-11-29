@@ -15,13 +15,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>【事例】商談時間が半分に。即時パース作成で成約率アップ | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/004-estimate-presentation.html">
-    <meta name="description" content="「もう少し明るい外壁にしたいんですが、どんなイメージになりますか？」お客様のこの一言に、どう答えていますか？「設計士に頼んで数日後にお見せします」では、お客様の熱が冷めてしまいます。
-商談中にその場で">
+    <meta name="description" content="工務店・リフォーム会社の商談で画像生成AIを活用し、その場で外観・内装パースを作成して商談時間を2時間から1時間以下へ短縮・成約率を高めた実践事例とプロンプトのコツを解説します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
     <meta property="og:title" content="【事例】商談時間が半分に。即時パース作成で成約率アップ | BuildMate">
-    <meta property="og:description" content="「もう少し明るい外壁にしたいんですが、どんなイメージになりますか？」お客様のこの一言に、どう答えていますか？「設計士に頼んで数日後にお見せします」では、お客様の熱が冷めてしまいます。
-商談中にその場で">
+    <meta property="og:description" content="画像生成AIを使って商談中にその場で外観・内装パースを作成し、商談時間を半分に短縮して成約率を高めた工務店の実践事例と手順を解説します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/004-estimate-presentation.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -41,15 +39,15 @@
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "【事例】商談時間が半分に。即時パース作成で成約率アップ", "datePublished": "2025-12-16", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/004-estimate-presentation.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "【事例】商談時間が半分に。即時パース作成で成約率アップ", "datePublished": "2025-12-16", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/004-estimate-presentation.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -70,8 +68,8 @@
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -81,54 +79,187 @@
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>【事例】商談時間が半分に。即時パース作成で成約率アップ</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>【事例】商談時間が半分に。即時パース作成で成約率アップ</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">事例</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">【事例】商談時間が<wbr>半分に<wbr>。<wbr>即時パース作成で<wbr>成約率アップ</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>「もう少し明るい外壁にしたいんですが、どんなイメージになりますか？」お客様のこの一言に、どう答えていますか？「設計士に頼んで数日後にお見せします」では、お客様の熱が冷めてしまいます。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">商談中にその場でパースを作る</h2>
-<p>画像生成AIを使えば、ヒアリングしながらリアルタイムでイメージ画像を生成できます。「木目調の外壁、南欧風、明るいベージュ」とテキストで入力するだけで、数秒後にはそれらしい外観イメージが完成します。</p>
-<p>実際にこの手法を取り入れた工務店では、商談時間が従来の2時間から1時間以下に短縮。「その場でイメージが共有できるので、お客様の迷いが格段に減った」という声が上がっています。</p>
-<ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/80 bg-wa-bg p-4 rounded-lg">
-<li>「もう少し明るい色で」に即座に対応できる</li>
-<li>家具を配置したインテリアイメージも生成可能</li>
-<li>お客様がその場でSNSにシェアしてくれることも</li>
-</ul>
-<p>高額なCADソフトは不要です。スマホやタブレット1台で実現できます。「見てもらってから決める」というお客様の心理に寄り添うことが、成約率アップの近道です。</p>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="019-system-failure-case.html" class="text-wa-brand hover:underline">【失敗談】高いシステムを導入しても現場が使ってくれない理由</a></li>
-      <li><a href="039-analog-ceo-dx.html" class="text-wa-brand hover:underline">【対談】アナログ一筋だった社長がDXに目覚めたきっかけ</a></li>
-      <li><a href="001-ai-cost-reduction.html" class="text-wa-brand hover:underline">月8万円の削減！工務店がAI導入で最初にやるべき3つのこと</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">事例</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">【事例】商談時間が<wbr>半分に。<wbr>即時パース作成で<wbr>成約率アップ</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2025.12.16（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">「もう少し明るい外壁にしたいんですが、どんなイメージになりますか？」——その一言に、数日待たせていませんか？</p>
+        <p class="mb-4">工務店やリフォーム会社の商談で、お客様が一番迷うのは「完成後のイメージが頭の中で描けないこと」です。ところが従来は、「設計担当に頼んで来週パースをお見せします」「外注するので1週間ほどお待ちください」と持ち帰るしかありませんでした。その1週間のあいだにお客様の熱は冷め、他社へ気持ちが傾いてしまうケースは珍しくありません。</p>
+        <p class="mb-4">この課題を解決するのが、<strong>画像生成AIを使った「商談中の即時パース作成」</strong>です。実際にこの運用を取り入れた工務店では、<strong>商談時間が従来の2時間から1時間以下へ短縮</strong>され、意思決定スピードと成約率が大きく改善しました。高額なCADソフトは不要で、タブレットやスマホ1台から始められる実践手順を解説します。</p>
+        <p class="mb-8 text-sm text-wa-gray">※本記事の事例は、これまでの現場・導入支援の経験をもとに構成したモデルケースです。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. 従来のパース作成と「AI即時パース」の決定的な違い</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. 商談時間を半分にする4ステップ実践フロー</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！商談用AIパース指示テンプレート</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 現場でトラブルを防ぐための注意点（期待値調整とCADの使い分け）</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. 従来のパース作成と「AI即時パース」の決定的な違い</h2>
+        <p class="mb-4">建築CADによる精密なパースは、本契約前や実施設計の段階で欠かせません。しかし初回商談やリフォームの方向性決めの段階では、<strong>「正確さ100%で1週間後」よりも「方向性80%で30秒後」</strong>のほうが、お客様の納得感と満足度は圧倒的に高くなります。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">比較項目</th>
+                <th class="border border-wa-border p-3 text-left">従来のCAD・外注パース</th>
+                <th class="border border-wa-border p-3 text-left">商談中のAI即時パース</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">作成にかかる時間</td>
+                <td class="border border-wa-border p-3">数日〜1週間（次回打ち合わせまで待機）</td>
+                <td class="border border-wa-border p-3 font-bold">30秒〜1分（その場で画面表示）</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">修正への対応</td>
+                <td class="border border-wa-border p-3">色や素材を変えるたびに再依頼・追加費用</td>
+                <td class="border border-wa-border p-3">「もう少し明るいベージュに」と即座に3案比較</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">必要な機材・コスト</td>
+                <td class="border border-wa-border p-3">専用CADソフト・ハイスペックPC・外注費</td>
+                <td class="border border-wa-border p-3">タブレットまたはスマホ＋月額3,000円前後のAI</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">向いているフェーズ</td>
+                <td class="border border-wa-border p-3">本契約前の仕様確定・確認申請・施工図連携</td>
+                <td class="border border-wa-border p-3">初回ヒアリング・リフォーム提案・テイスト擦り合わせ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="mb-4">実際に外壁塗装やLDKリフォームの現場で導入した工務店では、<strong>「お客様がその場で3パターンの色味を見比べて即決してくれるため、迷いが減って商談が2時間から50分に縮まった」「生成したイメージ画像をLINEで送ったら、奥様が喜んでご家族やSNSにシェアしてくれた」</strong>という成果が出ています。</p>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. 商談時間を半分にする4ステップ実践フロー</h2>
+        <p class="mb-4">商談中に慌てずスムーズに見せるには、事前の段取りが鍵になります。以下の4ステップで運用すると、誰でも安定した品質で提案できます。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：現地調査の写真、または手描きスケッチを用意する</strong><br>リフォームなら「現状の外観・リビングの写真」、新築なら「簡単な手描きスケッチや間取り図」をタブレットに取り込んでおきます。ゼロから文章だけで描くより、現状写真をベースにしたほうが現実味が一気に増します。</li>
+          <li><strong>ステップ2：ヒアリングしながらキーワードを3つ拾う</strong><br>お客様との会話から「テイスト（北欧風・和モダン・南欧風）」「色と素材（明るいベージュの塗り壁・木目調の軒天・無垢オーク床）」「暮らし方（明るいLDK・家具配置）」の3要素をメモします。</li>
+          <li><strong>ステップ3：その場で2〜3パターン生成して並べて見せる</strong><br>ChatGPTやGeminiの画像生成機能に現状写真と指示文を渡し、色味違いやテイスト違いを2〜3案作成します。1案だけ見せるより比較対象があるほうが、「A案の色で、B案の木の雰囲気にしたい」と本音を引き出しやすくなります。</li>
+          <li><strong>ステップ4：気に入った1枚をLINEで送り、次回までの熱量を保つ</strong><br>商談終了時に「今日のイメージ案です」と1枚お渡ししておくだけで、ご家族での相談がスムーズに進み、他社との差別化にもつながります。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！商談用AIパース指示テンプレート</h2>
+        <p class="mb-4">商談中にゼロから指示文を考えると時間がかかります。以下のテンプレートをメモアプリに保存しておき、カッコ内だけを入れ替えて現状写真と一緒にAIへ送るのがおすすめです。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 指示
+添付した現在の住宅写真をもとに、リフォーム後の完成イメージ写真を作成してください。
+
+# 変更するポイント
+- 外壁：明るいベージュの塗り壁調に変更（玄関まわりだけ木目調のアクセント）
+- 屋根：落ち着いたチャコールグレーに塗装
+- 雰囲気：南欧風の明るく温かみのある印象、晴れた昼間の自然な光
+
+# 維持するポイント（厳守）
+- 建物の形、窓の位置と大きさ、周囲の道路や隣家とのバランスは元の写真のまま変えないこと
+- 実在する日本の住宅として自然なリアル写真仕上げにすること（CGっぽくしすぎない）</pre>
+        </div>
+
+        <p class="mb-4">内装リフォームの場合も同様に、「添付のLDK写真について、窓の位置と天井高は維持したまま、床を明るいオーク無垢材、壁を白の漆喰調に変更し、木製ダイニングテーブルと観葉植物を配置したイメージを作成」と指定するだけで、お客様が暮らしを想像しやすい1枚が出力されます。</p>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 現場でトラブルを防ぐための注意点（期待値調整とCADの使い分け）</h2>
+        <p class="mb-4">AIパースは非常に強力ですが、建築の実務では「言った・言わない」「イメージと違う」を防ぐ配慮が欠かせません。次の3点を徹底してください。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>「あくまで方向性を合わせるイメージ図」と必ず口頭・文字で伝える</strong>：AIは構造上の制約や実在しない部材を勝手に描くことがあります。「これで好みの方向性を決めて、正式な寸法と部材は図面・サンプルで確定します」と最初に約束しておくことが大切です。</li>
+          <li><strong>実物の色見本・サンプル帳とセットで使う</strong>：モニター上の色は光の当たり方で違って見えます。AIパースで全体のバランスを決めたら、その場でメーカーの塗り板や床材サンプルを横に並べて確認すると、引き渡し後のギャップを防げます。</li>
+          <li><strong>写真の個人情報（表札・車のナンバー・隣家）に配慮する</strong>：外観写真をAIへアップロードする前に、表札やナンバープレート部分はトリミングまたは塗りつぶしてから使うルールにしておくと安心です。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">接客・営業の現場からスタートし、約1,200件の施工管理でお客様と向き合うなかで感じてきたのは、契約をためらう一番の理由は価格よりも「仕上がりが想像できない不安」だということです。高額な専用ソフトを全員分そろえなくても、今お使いのタブレットやスマホに生成AIを少し足すだけで、30秒で方向性を共有できます。AIはあくまでイメージをすり合わせる手段です。説明や持ち帰りの手間が減ったぶん、「どんな暮らしをしたいか」をお客様とじっくり語り合う、人にしかできない時間に充ててみてください。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>商談中に画像生成AIで即時パースを見せることで、お客様の迷いが減り、商談時間の短縮と成約率アップにつながる</li>
+          <li>初回ヒアリングやテイスト決めは「AI即時パース」、本契約前の精密な仕様確定は「CAD・実物サンプル」と使い分けるのが鉄則</li>
+          <li>現状写真＋定型プロンプトを使えば、高額なソフトなしでスマホやタブレット1台から30秒で提案できる</li>
+          <li>トラブル防止のため「方向性確認用のイメージ」であることを明示し、表札などの個人情報は伏せて利用する</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. CADを操作できない営業担当者でも本当に作れますか？</p>
+            <p class="text-wa-text text-base m-0">はい、作れます。特別な図面ソフトの知識は不要で、写真を1枚アップロードして日本語で「外壁を明るいベージュに」と指示するだけです。テンプレートを用意しておけば、入社間もない営業担当でも同じ品質で提案できます。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 外壁塗装や内装リフォーム以外、新築の注文住宅でも使えますか？</p>
+            <p class="text-wa-text text-base m-0">はい、新築でも活用できます。手描きの外観スケッチや間取り図をAIに読み込ませて「平屋・ガルバリウム外壁・ウッドデッキ付き」のように指示を出せば、初回プラン提案の段階で完成イメージを共有できます。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 生成した画像と実際の仕上がりが違ってクレームになりませんか？</p>
+            <p class="text-wa-text text-base m-0">「完成保証図ではなく、色味やテイストの方向性を合わせるためのイメージ」と事前に説明し、必ず実物の建材サンプル・色見本帳と照合して仕様決定する流れを守れば、むしろ認識ズレによるクレームを減らす効果があります。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="019-system-failure-case.html" class="text-wa-brand hover:underline">【失敗談】高いシステムを導入しても現場が使ってくれない理由</a></li>
+            <li><a href="039-analog-ceo-dx.html" class="text-wa-brand hover:underline">【対談】アナログ一筋だった社長がDXに目覚めたきっかけ</a></li>
+            <li><a href="001-ai-cost-reduction.html" class="text-wa-brand hover:underline">月8万円の削減！工務店がAI導入で最初にやるべき3つのこと</a></li>
+            <li><a href="../gas.html" class="text-wa-brand hover:underline">【無料】工務店向けGoogle（GAS）業務自動化事例を見る</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">接客・営業の現場を経て、施工管理として約1,200件の建築・リフォーム現場を経験。その後、建設業向けSaaSで200社超の導入支援に携わる。2024年秋から非エンジニアとしてゼロから生成AIを学び、GASや業務ツール、170ページ超の自社サイトまで自ら構築。「今ある道具を活かし、AIは手段として小さく始める」を信条に、中小工務店向けのAI・Google活用を伴走支援。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">貴社の商談に合わせた「AIパース提案の型」を作りませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、商談の成約率を高めるAIパース活用や見積・事務の自動化を伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -142,38 +273,33 @@
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>

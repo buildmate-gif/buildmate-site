@@ -15,11 +15,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>現場の「ヒヤリハット」情報を共有し安全意識を高める仕組み | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/034-near-miss-safety.html">
-    <meta name="description" content="「あの時、もう少しで大怪我だった」。ヒヤリハットは、重大な事故が起きる前に必ず存在します。しかし多くの現場では、その情報が当事者の記憶の中だけで消えていきます。記録されなければ、同じ危険が繰り返されま">
+    <meta name="description" content="紙の報告書では集まらない現場のヒヤリハットを、LINEの写真・音声送信とAI自動分類で無理なく収集・共有！安全大会の資料作成や朝礼KY活動まで活かす工務店向けの安全管理DX手順とプロンプトを解説します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
     <meta property="og:title" content="現場の「ヒヤリハット」情報を共有し安全意識を高める仕組み | BuildMate">
-    <meta property="og:description" content="「あの時、もう少しで大怪我だった」。ヒヤリハットは、重大な事故が起きる前に必ず存在します。しかし多くの現場では、その情報が当事者の記憶の中だけで消えていきます。記録されなければ、同じ危険が繰り返されま">
+    <meta property="og:description" content="LINEの写真・音声で報告ハードルを下げ、AIが自動分類・傾向分析して安全大会資料まで作れる工務店向けヒヤリハット共有の仕組みを解説します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/034-near-miss-safety.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -39,15 +39,15 @@
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "現場の「ヒヤリハット」情報を共有し安全意識を高める仕組み", "datePublished": "2026-01-05", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/034-near-miss-safety.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "現場の「ヒヤリハット」情報を共有し安全意識を高める仕組み", "datePublished": "2026-01-05", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/034-near-miss-safety.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -68,8 +68,8 @@
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -79,54 +79,189 @@
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>現場の「ヒヤリハット」情報を共有し安全意識を高める仕組み</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>現場の「ヒヤリハット」情報を共有し安全意識を高める仕組み</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">DX</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">現場の「ヒヤリハット」情報を<wbr>共有し安全意識を<wbr>高める仕組み</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>「あの時、もう少しで大怪我だった」。ヒヤリハットは、重大な事故が起きる前に必ず存在します。しかし多くの現場では、その情報が当事者の記憶の中だけで消えていきます。記録されなければ、同じ危険が繰り返されます。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">報告のハードルを下げることが先決</h2>
-<p>ヒヤリハット報告が定着しない最大の理由は、「報告書を書くのが面倒」だからです。LINEで写真を撮って送るだけ、音声でひと言録音するだけ。この手軽さに変えるだけで、報告件数が劇的に増えた現場があります。AIがその内容を自動で分類・記録し、週次でまとめて管理者に共有する仕組みを作れば、情報の抜け漏れもなくなります。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">蓄積データが安全大会の資料になる</h2>
-<ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/80 bg-wa-bg p-4 rounded-lg">
-<li>「転倒リスク」「落下リスク」など種類別に自動集計できる</li>
-<li>過去のヒヤリハットをAIが分析し「この時期・この工程で多い」という傾向を可視化</li>
-<li>安全大会用のスライドをAIが自動生成してくれる</li>
-</ul>
-<p>安全は、管理する側の意識だけでは作れません。現場全員が「報告しやすい環境」を整えることが、事故ゼロへの確実な一歩です。</p>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="010-construction-dx-2026.html" class="text-wa-brand hover:underline">2026年問題に備える。建設DXの最初の一歩とは</a></li>
-      <li><a href="026-google-maps-route.html" class="text-wa-brand hover:underline">Googleマップ活用で現場へのルート作成を完全自動化</a></li>
-      <li><a href="046-cleaning-scoring.html" class="text-wa-brand hover:underline">現場の清掃状況を画像解析でスコアリングしてみた</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">DX</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">現場の「ヒヤリハット」情報を<wbr>共有し安全意識を<wbr>高める仕組み</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2026.01.05（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">「あのとき、もう少しで大怪我だった……」——そのヒヤリハット、当事者の記憶の中だけで消えていませんか？</p>
+        <p class="mb-4">労働安全の分野で有名な「ハインリッヒの法則」にある通り、1件の重大事故の背後には29件の軽微な事故、そして300件のヒヤリハット（ヒヤッとした・ハッとした出来事）が存在します。しかし中小工務店やリフォーム会社の現場では、「紙の報告書を書くのが面倒」「怒られそうで言い出しにくい」といった理由から、せっかくの危険予知情報が共有されないまま同じ危険が繰り返されがちです。</p>
+        <p class="mb-8">この壁を壊す鍵は、<strong>「LINEで写真1枚または音声ひと言を送るだけ」まで報告ハードルを下げ、整理・分類・集計をAIに任せること</strong>です。本記事では、現場から自然にヒヤリハットが集まり、週次共有から安全大会の資料作成まで自動化できる実践手順とプロンプトを解説します。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. 紙のヒヤリハット報告が続かない理由とAI活用のメリット</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. 現場全員が参加できる！ヒヤリハット共有の4ステップ</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！ヒヤリハット自動分類＆安全大会資料プロンプト例</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 報告件数を増やし続けるための現場ルールと注意点</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. 紙のヒヤリハット報告が続かない理由とAI活用のメリット</h2>
+        <p class="mb-4">ヒヤリハット活動が形骸化する最大の原因は、「現場が報告する手間」と「管理者が集計してフィードバックする手間」の両方が重すぎることです。紙運用とLINE＋AI運用の違いを比較してみましょう。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">比較項目</th>
+                <th class="border border-wa-border p-3 text-left">紙のヒヤリハット報告書</th>
+                <th class="border border-wa-border p-3 text-left">LINE送信＋AI自動整理</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">現場の報告手間</td>
+                <td class="border border-wa-border p-3">事務所で用紙に手書き（5〜10分かかり後回し）</td>
+                <td class="border border-wa-border p-3">その場で写真1枚＋ひと言音声で15秒完了</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">分類・記録作業</td>
+                <td class="border border-wa-border p-3">ファイルに挟むだけで傾向が見えない</td>
+                <td class="border border-wa-border p-3">AIが「墜落・転倒・飛来・感電」等へ自動分類</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">他現場への共有</td>
+                <td class="border border-wa-border p-3">月1回の会議まで共有されず対応が遅れる</td>
+                <td class="border border-wa-border p-3">週次で要約し、全現場の朝礼KYへ即座に還元</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">安全大会の資料</td>
+                <td class="border border-wa-border p-3">毎年ゼロからスライド作成し数時間かかる</td>
+                <td class="border border-wa-border p-3">蓄積データから傾向グラフ・対策案をAIが自動生成</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. 現場全員が参加できる！ヒヤリハット共有の4ステップ</h2>
+        <p class="mb-4">完璧な安全管理システムを最初から入れる必要はありません。まずは今あるLINEとAIだけで、次の4ステップを回してみましょう。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：専用の「安全・ヒヤリハットLINEグループ」を1つ作る</strong><br>普段の業務連絡グループと混ぜると埋もれてしまうため、安全情報だけの専用グループを作ります。協力業者さんも含めるか、まずは社内＋専属大工さんから始めるのがおすすめです。</li>
+          <li><strong>ステップ2：「写真1枚＋ひと言」の超軽量ルールで送ってもらう</strong><br>「仮設コードに足を引っ掛けそうになった」「脚立の足元が少しぐらついた」「足場から小石が落ちそうだった」など、長い文章は不要にします。スマホで現場写真を撮り、音声入力で1行添えて送るだけで完了です。</li>
+          <li><strong>ステップ3：週1回、溜まった報告をAIで分類・対策案つきレポートにする</strong><br>金曜日の夕方に、その週のLINE投稿をまとめてAIへ貼り付けます。AIが危険区分（転倒・落下・挟まれ・切り傷など）ごとに整理し、「来週の朝礼で伝えるべき30秒コメント」まで自動作成してくれます。</li>
+          <li><strong>ステップ4：月次・年次で蓄積し、安全大会の教材として活用する</strong><br>スプレッドシートに毎月記録を貯めておけば、「梅雨時は足元の滑り・転倒が増える」「解体工程で飛来・落下が多い」といった貴社特有の傾向が可視化され、そのまま安全大会のスライド構成として使えます。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！ヒヤリハット自動分類＆安全大会資料プロンプト例</h2>
+        <p class="mb-4">LINEグループに集まった1週間〜1ヶ月分のヒヤリハット報告を、そのまま以下のプロンプトへ貼り付けるだけで、分析表・再発防止策・朝礼用トークまで一気に作れます。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 役割
+あなたは、住宅建築・リフォーム現場の安全衛生管理（KY活動・安全大会）に精通した専門家です。
+
+# 目的
+以下の【現場からのヒヤリハット報告メモ】を整理・分類し、全現場への水平展開レポートと朝礼用コメントを作成してください。
+
+# 出力してほしい内容（4点）
+1. 【一覧表】報告内容を以下の列で整理
+   （発生工程 ／ 危険区分[墜落・転倒・落下・挟まれ・切創・その他] ／ 概要 ／ 危険度[高・中・低] ／ すぐできる再発防止策）
+2. 【傾向サマリー】今回特に多かったリスクと、季節・工程上の注意点を3行で要約
+3. 【朝礼KY用30秒トーク】現場監督がそのまま読み上げられる短い注意喚起メッセージ
+4. 【安全大会スライド案】このデータをもとにした次回の安全大会テーマ案（タイトル＋箇条書き3点）
+
+# トーン
+誰かを責める表現は一切使わず、「仕組みと事前確認で防ぐ」前向きな安全文化を育てる表現にしてください。
+
+# 現場からのヒヤリハット報告メモ
+（ここにLINE等から集まった報告をそのまま貼り付け）</pre>
+        </div>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 報告件数を増やし続けるための現場ルールと注意点</h2>
+        <p class="mb-4">ヒヤリハット活動は「報告してくれた人を絶対に責めない」という心理的安全性の設計がすべてです。現場で定着させるために次の3つを徹底しましょう。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>報告が来たら「まず感謝」を必ず返す</strong>：「なんでそんな危ないことをしたんだ」と一度でも叱ると、翌日から報告はゼロになります。「よく気づいて共有してくれた、ありがとう！」と社長・監督が即座にリアクションすることが最重要です。</li>
+          <li><strong>「良かった安全対策（グッド事例）」も同じグループで共有する</strong>：危険情報だけでなく、「この養生がきれいでつまずきにくい」「脚立の使い方が安全」といった良い事例も一緒に褒めることで、報告のハードルがさらに下がります。</li>
+          <li><strong>お施主様のプライバシーや個人名が写り込まないようにする</strong>：現場写真を送る際は、表札や車のナンバー、お施主様の室内の私物が写らないよう画角に気をつけ、共有範囲を社内・関係業者のみに限定します。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">約3年半で約1,200件の現場を見てきて強く感じるのは、大きな事故が起きれば怪我をした職人さん本人はもちろん、ご家族、お施主様、そして会社全体が深く傷つくということです。安全は「気をつけろ」という精神論だけでは守れません。ただ、200社超の導入支援に携わってきた経験から言っても、現場は1分1秒変化しており、疲れて帰社してから紙や専用画面へ細かいヒヤリハット報告書を書かせる仕組みは必ず形骸化します。現場の人が触る入口は「普段のLINEに写真1枚とひと言送るだけ」と徹底的に軽くし、分類・集計や安全大会の資料づくりといった裏側だけをAIやGASでつなぐのが設計のコツです。今あるツールに小さく足すだけで、15秒の気づきが事故ゼロを守る確かな仕組みに変わります。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>ヒヤリハット報告が続かない最大の原因は、紙への記入と集計の「手間の重さ」にある</li>
+          <li>LINEで写真1枚＋ひと言音声を送るだけの仕組みに変えれば、現場からの報告件数が劇的に増える</li>
+          <li>集まった報告はAIに自動分類・対策立案させ、週次の朝礼KYや年次の安全大会資料へそのまま活かせる</li>
+          <li>「報告してくれたらまず感謝する」というルールを徹底することで、現場全員の安全意識が自然と高まる</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 職人からなかなか最初の報告が上がってきません。どう促せばいいですか？</p>
+            <p class="text-wa-text text-base m-0">最初の2週間は、社長や現場監督が自ら現場を回って「今日ここで段差につまずきそうになった」「コードの取り回しをこう直した」と1日1件投稿して手本を見せるのが最も効果的です。「この程度で送っていいんだ」と分かれば自然と集まり始めます。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 匿名で報告できる仕組みにすることもできますか？</p>
+            <p class="text-wa-text text-base m-0">はい、Googleフォームを使って「氏名の入力欄なし・写真添付とひと言メモだけ」の匿名フォームを作れば、言い出しにくい内容でも心理的な負担なく報告してもらえます。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. LINEに送ったヒヤリハットを自動でスプレッドシートへ蓄積できますか？</p>
+            <p class="text-wa-text text-base m-0">はい、LINE公式アカウント（またはGoogleフォーム）とGAS（Google Apps Script）を連携させれば、送信と同時に日時・工程・危険区分がスプレッドシートへ自動記録され、週次レポートを自動配信する仕組みも構築できます。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="010-construction-dx-2026.html" class="text-wa-brand hover:underline">2026年問題に備える。建設DXの最初の一歩とは</a></li>
+            <li><a href="026-google-maps-route.html" class="text-wa-brand hover:underline">Googleマップ活用で現場へのルート作成を完全自動化</a></li>
+            <li><a href="046-cleaning-scoring.html" class="text-wa-brand hover:underline">現場の清掃状況を画像解析でスコアリングしてみた</a></li>
+            <li><a href="../gas.html" class="text-wa-brand hover:underline">【無料】工務店向けGoogle（GAS）業務自動化事例を見る</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">住宅・リフォームの施工管理として約3年半で約1,200件の現場を担当した後、建築系SaaSの200社超の導入支援に携わってきた。エンジニア未経験からAIを使ってGASやGoogleマップ・スプレッドシート連携、現場向けWebツールを自ら構築。「裏側はしっかりつなぎ、現場が触る画面は迷わず・負担なく」を設計基準に、今ある環境へ小さく足す中小工務店向けAI・自動化を伴走支援。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">貴社の「安全管理・ヒヤリハット共有の仕組み」を一緒に作りませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、LINE・Googleフォーム・AIを活用した負担の少ない安全管理DXを伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -140,38 +275,33 @@
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>

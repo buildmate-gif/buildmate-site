@@ -15,13 +15,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Googleマップ活用で現場へのルート作成を完全自動化 | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/026-google-maps-route.html">
-    <meta name="description" content="複数の現場を1日で巡回する日、どのルートで回るかの段取りに時間を取られていませんか？「Aの現場が終わったら、次はBかCか……」と地図を見ながら考える時間は、AIに任せられます。
-住所リストを貼るだけで">
+    <meta name="description" content="複数現場を1日で巡回する工務店の現場監督・営業担当者向けに、住所リストとAI・Googleマップ・スプレッドシートを組み合わせて最適な巡回ルート作成を自動化し、移動時間と燃料費を削減する手順を解説します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
     <meta property="og:title" content="Googleマップ活用で現場へのルート作成を完全自動化 | BuildMate">
-    <meta property="og:description" content="複数の現場を1日で巡回する日、どのルートで回るかの段取りに時間を取られていませんか？「Aの現場が終わったら、次はBかCか……」と地図を見ながら考える時間は、AIに任せられます。
-住所リストを貼るだけで">
+    <meta property="og:description" content="複数現場の巡回順をAIとGoogleマップで自動最適化。1日30分の移動ロスとガソリン代を削減する工務店向け実践手順とコピペ用プロンプトを解説します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/026-google-maps-route.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -41,15 +39,15 @@
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "Googleマップ活用で現場へのルート作成を完全自動化", "datePublished": "2025-12-23", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/026-google-maps-route.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "Googleマップ活用で現場へのルート作成を完全自動化", "datePublished": "2025-12-23", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/026-google-maps-route.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -70,8 +68,8 @@
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -81,48 +79,194 @@
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>Googleマップ活用で現場へのルート作成を完全自動化</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>Googleマップ活用で現場へのルート作成を完全自動化</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">DX</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">Googleマップ活用で<wbr>現場へのルート作成を<wbr>完全<wbr>自動化</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>複数の現場を1日で巡回する日、どのルートで回るかの段取りに時間を取られていませんか？「Aの現場が終わったら、次はBかCか……」と地図を見ながら考える時間は、AIに任せられます。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">住所リストを貼るだけで最適ルートが出る</h2>
-<p>その日に回る現場の住所をAIに渡し、「Googleマップで最短順に並べて」と指示するだけで、効率的な巡回順が提示されます。さらにGoogleマップの「ルートの最適化」機能と組み合わせれば、移動時間と燃料コストの削減につながります。</p>
-<p>小さな改善に見えますが、1日30分の移動ロスが毎日続けば、年間で100時間以上の差になります。現場が多い時期ほど効果を実感できる、すぐに始められる改善です。ガソリン代の節約としても、環境負荷の低減としても、無駄な移動を減らすことは会社全体のメリットになります。</p>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="010-construction-dx-2026.html" class="text-wa-brand hover:underline">2026年問題に備える。建設DXの最初の一歩とは</a></li>
-      <li><a href="034-near-miss-safety.html" class="text-wa-brand hover:underline">現場の「ヒヤリハット」情報を共有し安全意識を高める仕組み</a></li>
-      <li><a href="046-cleaning-scoring.html" class="text-wa-brand hover:underline">現場の清掃状況を画像解析でスコアリングしてみた</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">DX</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">Googleマップ活用で<wbr>現場へのルート作成を<wbr>完全<wbr>自動化</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2025.12.23（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">「今日は5件の現場巡回と現調があるけど、どの順番で回れば一番ムダがないか……」——毎朝、地図を見ながら頭を悩ませていませんか？</p>
+        <p class="mb-4">工務店やリフォーム会社の現場監督・アフター点検担当・営業担当にとって、複数現場を1日で巡回する段取りは日常茶飯事です。しかし、頭の中の土地勘だけでルートを組むと、同じ幹線道路を往復してしまったり、時間指定のある立会いにギリギリになったりと、気づかないうちに大きな移動ロスが生まれます。1日わずか30分の無駄でも、年間240日稼働すれば<strong>120時間以上（丸15日分）の時間とガソリン代の損失</strong>になります。</p>
+        <p class="mb-8">こうした巡回ルートの段取りは、<strong>生成AIとGoogleマップ（さらに進めるならGoogleスプレッドシート＋GAS）</strong>を組み合わせることで、住所リストを貼るだけでほぼ自動化できます。本記事では、時間指定や滞在時間も考慮した最適ルート作成の具体手順と、そのまま使えるプロンプトを解説します。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. 従来のルート決めと「AI＋Googleマップ自動化」の比較</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. 住所リストを貼るだけ！最適ルート自動作成の4ステップ</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！現場巡回ルート最適化プロンプト例</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 現場巡回で失敗しないための注意点（渋滞・駐車・時間指定）</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. 従来のルート決めと「AI＋Googleマップ自動化」の比較</h2>
+        <p class="mb-4">土地勘のあるベテランでも、5件以上の訪問先と時間制約（例：「B様邸は10時厳守」「資材屋に昼前までに寄る」）が重なると、最適な順番を瞬時に見抜くのは困難です。手作業でのルート決めと自動化の違いを比較してみましょう。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">比較項目</th>
+                <th class="border border-wa-border p-3 text-left">土地勘・都度ナビ入力</th>
+                <th class="border border-wa-border p-3 text-left">AI＋Googleマップルート自動化</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">朝の段取り時間</td>
+                <td class="border border-wa-border p-3">地図を見比べて10〜15分かかる</td>
+                <td class="border border-wa-border p-3">住所を貼って30秒で巡回表＋地図URL完成</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">移動ロス・燃料費</td>
+                <td class="border border-wa-border p-3">往復や遠回りが起きやすく1日20〜40分のロス</td>
+                <td class="border border-wa-border p-3">一筆書きの最短順で移動時間とガソリン代を削減</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">新人・応援スタッフ</td>
+                <td class="border border-wa-border p-3">土地勘がなく、都度住所を打ち込むミスが発生</td>
+                <td class="border border-wa-border p-3">URLをタップするだけでそのままナビ開始できる</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">急な予定変更</td>
+                <td class="border border-wa-border p-3">頭の中で組み直し、次の現場に遅刻しがち</td>
+                <td class="border border-wa-border p-3">AIに1件追加・削除を指示して即座に再計算</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. 住所リストを貼るだけ！最適ルート自動作成の4ステップ</h2>
+        <p class="mb-4">専用の配車ソフトを契約する必要はありません。まずは普段使っている生成AIとGoogleマップだけで、今日から次の4ステップを試してみてください。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：当日の訪問先（住所・時間指定・滞在目安）を箇条書きにする</strong><br>出発地（事務所または自宅）、訪問する現場の住所、施主様との立会い時間や資材搬入の時間指定、だいたいの滞在時間（例：30分）をメモに書き出します。スプレッドシートの案件台帳からコピーすれば手入力も不要です。</li>
+          <li><strong>ステップ2：AIに巡回順と「Googleマップ一括URL」を作らせる</strong><br>後述のプロンプトにリストを貼って送信すると、AIが時間指定を守りながらムダのない巡回順とタイムスケジュールを組み、さらにスマホで1タップすれば全経由地がセットされたGoogleマップが開く専用URLまで出力してくれます。</li>
+          <li><strong>ステップ3：Googleマップ側で最新の渋滞状況と経路を最終確認する</strong><br>生成されたURLをスマホで開くと、出発地から最終目的地までのルートが地図上に表示されます。時間帯による渋滞や通行止めが反映されているかを確認し、そのままナビを開始します。</li>
+          <li><strong>ステップ4：定期点検や複数台運用ならスプレッドシート＋GASで完全自動化する</strong><br>アフター点検などで毎週10件以上回る場合は、Googleスプレッドシートに現場住所を並べてGAS（Google Apps Script）のMapsサービスと連携させれば、ボタン1つで移動距離・所要時間の計算と最適ルートのURL生成を完全自動化できます。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！現場巡回ルート最適化プロンプト例</h2>
+        <p class="mb-4">以下のプロンプトに当日の出発地と訪問先リストを貼り付けるだけで、タイムスケジュールとGoogleマップ起動用URLがまとめて返ってきます。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 役割
+あなたは、工務店の現場巡回と移動スケジュール最適化の専門家です。
+
+# 目的
+以下の【本日の訪問リスト】をもとに、移動距離と時間のロスが最小になる巡回順とタイムスケジュールを作成してください。
+
+# 条件
+- 時間指定がある現場は最優先で守り、10〜15分の余裕（バッファ）を見込むこと
+- 各現場の滞在時間を差し引き、昼休憩（12:00〜13:00の間で45〜60分）も組み込むこと
+- 最後に、スマホでそのまま開ける「Googleマップの複数経由地ルートURL（https://www.google.com/maps/dir/...形式）」を生成すること
+
+# 出力形式
+1. おすすめの巡回タイムスケジュール（出発〜帰社まで表形式）
+2. この順番にした理由（渋滞回避・エリア集約などのポイント）
+3. Googleマップ一括起動URL（そのままタップできる形式）
+
+# 本日の訪問リスト
+- 出発・帰社：〇〇県〇〇市〇〇町1-1（8:30出発）
+- A様邸（住所：〇〇、滞在30分、時間指定なし）
+- B様邸（住所：〇〇、滞在45分、10:30に施主様立会い厳守）
+- C様邸（住所：〇〇、滞在20分、午前中希望）
+- 〇〇建材店（住所：〇〇、滞在15分、資材引き取り）
+- D様邸（住所：〇〇、滞在40分、14:00以降）</pre>
+        </div>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 現場巡回で失敗しないための注意点（渋滞・駐車・時間指定）</h2>
+        <p class="mb-4">AIとGoogleマップの連携は強力ですが、実際の現場では「地図上の最短距離＝最速」とは限りません。次の3点に気をつけて運用しましょう。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>細い生活道路や2tトラック進入不可ルートに注意する</strong>：Googleマップは乗用車前提の近道を案内することがあります。トラックや資材満載のハイエースで回る場合は、ナビ開始前に主要道路経由になっているかを必ず目視で確認しましょう。</li>
+          <li><strong>AIが出す所要時間はあくまで目安として扱う</strong>：生成AI単体はリアルタイムの工事渋滞を把握できないため、巡回順の組み立てはAIに任せ、正確な到着時刻の確認は必ずGoogleマップのナビ画面で行う役割分担が安全です。</li>
+          <li><strong>「現場の駐車場情報」をGoogleマップのマイリストに保存しておく</strong>：一度行った現場のコインパーキングや資材荷下ろし位置をGoogleマップの「保存済みリスト（共有可能）」に登録しておくと、別の日や他の職人・監督が向かうときの検索ロスもゼロになります。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">約3年半で約1,200件の住宅・リフォーム現場を回っていた当時、1日何件も掛け持ちする巡回ルートのムダは、時間以上に監督の体力と集中力をじわじわ奪っていました。1日30分早く事務所に戻れるだけで、見積書や工程表を落ち着いて確認する余裕が生まれ、現場のミスも減ります。私自身エンジニア出身ではありませんが、AIを相棒にGoogleマップとスプレッドシートをGASでつなぐ仕組みを自作してきました。AIだけで解決しようとせず、今あるGoogleマップやカレンダーに小さく足すのが一番現実的です。裏側はGASやAPIでしっかりつなぎつつ、現場の人が朝触るのは「届いたURLを1タップするだけ」にしてしまえば、土地勘に頼らず誰でも迷わず動けます。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>1日30分の移動ロスをなくすだけで、年間100時間以上の稼働時間と燃料コストを削減できる</li>
+          <li>訪問先リストと時間指定をAIに渡すだけで、巡回タイムスケジュールとGoogleマップ一括URLが30秒で作れる</li>
+          <li>巡回順の設計はAI、リアルタイムの渋滞・道路状況の確認はGoogleマップと役割分担するのが鉄則</li>
+          <li>案件台帳のスプレッドシートとGASを連携させれば、複数現場・定期点検のルート作成まで自動化できる</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. Googleマップの経由地は何件まで1つのルートに入れられますか？</p>
+            <p class="text-wa-text text-base m-0">通常のGoogleマップアプリでは出発地を含めて最大10地点（経由地9件）まで設定できます。1日に10件以上回るアフター点検などの場合は、午前便・午後便の2ルートに分けてURLを作ると見やすく操作も快適です。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. お施主様の住所をそのままAIに入力しても大丈夫ですか？</p>
+            <p class="text-wa-text text-base m-0">氏名は入れず「A様邸」「現場1」などの記号に置き換え、番地の細かい枝番まで省いた町名・丁目レベルで渡しても巡回順の最適化は十分機能します。有料プランの学習オフ設定と併用すればさらに安心です。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. Googleカレンダーの予定から自動でルートを作ることはできますか？</p>
+            <p class="text-wa-text text-base m-0">はい、Googleカレンダーの「場所」欄に現場住所を入れておけば、GAS（Google Apps Script）を使って毎朝7時に「本日の現場巡回ルートURL」を自動でLINEやメールへ届ける仕組みも構築できます。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="010-construction-dx-2026.html" class="text-wa-brand hover:underline">2026年問題に備える。建設DXの最初の一歩とは</a></li>
+            <li><a href="034-near-miss-safety.html" class="text-wa-brand hover:underline">現場の「ヒヤリハット」情報を共有し安全意識を高める仕組み</a></li>
+            <li><a href="046-cleaning-scoring.html" class="text-wa-brand hover:underline">現場の清掃状況を画像解析でスコアリングしてみた</a></li>
+            <li><a href="../gas.html" class="text-wa-brand hover:underline">【無料】工務店向けGoogle（GAS）業務自動化事例を見る</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">住宅・リフォームの施工管理として約3年半で約1,200件の現場を担当した後、建築系SaaSの200社超の導入支援に携わってきた。エンジニア未経験からAIを使ってGASやGoogleマップ・スプレッドシート連携、現場向けWebツールを自ら構築。「裏側はしっかりつなぎ、現場が触る画面は迷わず・負担なく」を設計基準に、今ある環境へ小さく足す中小工務店向けAI・自動化を伴走支援。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">貴社の「現場巡回・スケジュール自動化」を一緒に設計しませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、Googleマップ・カレンダー・スプレッドシートを活用した移動ロス削減やGAS自動化の設計を伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -136,38 +280,33 @@
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>

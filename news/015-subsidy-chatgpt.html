@@ -13,15 +13,13 @@
     <link rel="icon" href="../favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="../theme-a2.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>補助金申請の書類作成をChatGPTで半自動化する方法 | BuildMate</title>
+    <title>補助金申請の書類作成をChatGPTで半自動化する方法｜工務店の公募要領読解・事業計画書づくり | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/015-subsidy-chatgpt.html">
-    <meta name="description" content="補助金は「知っている会社」と「知らない会社」で、受け取れる金額に大きな差がつきます。しかし申請書類の作成が面倒で、手が出せないまま締め切りを迎えてしまう——そんな声をよく聞きます。
-AIを「書類作成の">
+    <meta name="description" content="IT導入補助金・ものづくり補助金・省エネ補助金など、工務店が使える補助金の申請書類作成をChatGPTで半自動化する実践手順とコピペ用プロンプトを元・施工管理が解説します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
-    <meta property="og:title" content="補助金申請の書類作成をChatGPTで半自動化する方法 | BuildMate">
-    <meta property="og:description" content="補助金は「知っている会社」と「知らない会社」で、受け取れる金額に大きな差がつきます。しかし申請書類の作成が面倒で、手が出せないまま締め切りを迎えてしまう——そんな声をよく聞きます。
-AIを「書類作成の">
+    <meta property="og:title" content="補助金申請の書類作成をChatGPTで半自動化する方法｜工務店の公募要領読解・事業計画書づくり | BuildMate">
+    <meta property="og:description" content="IT導入補助金・ものづくり補助金・省エネ補助金など、工務店が使える補助金の申請書類作成をChatGPTで半自動化する実践手順とコピペ用プロンプトを元・施工管理が解説します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/015-subsidy-chatgpt.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -41,15 +39,15 @@ AIを「書類作成の">
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "補助金申請の書類作成をChatGPTで半自動化する方法", "datePublished": "2026-07-24", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/015-subsidy-chatgpt.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "補助金申請の書類作成をChatGPTで半自動化する方法｜工務店の公募要領読解・事業計画書づくり", "datePublished": "2026-07-24", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/015-subsidy-chatgpt.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -70,8 +68,8 @@ AIを「書類作成の">
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -81,54 +79,192 @@ AIを「書類作成の">
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>補助金申請の書類作成をChatGPTで半自動化する方法</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>補助金申請の書類作成をChatGPTで半自動化する方法</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">AI活用</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">補助金申請の書類作成を<wbr>ChatGPTで<wbr>半<wbr>自動化する方法</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>補助金は「知っている会社」と「知らない会社」で、受け取れる金額に大きな差がつきます。しかし申請書類の作成が面倒で、手が出せないまま締め切りを迎えてしまう——そんな声をよく聞きます。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">AIを「書類作成の補助員」として使う</h2>
-<p>過去に採択された補助金申請書をAIに読み込ませ、「うちの会社の事業内容はこうです。同じ形式で申請書を書いて」と指示します。完成度100%にはなりませんが、白紙から書くよりはるかに速く下書きが完成します。</p>
-<p>特に「事業計画書」や「導入効果の説明」といった文章部分は、AIが得意とするところです。数字や固有名詞だけ自分で確認・修正すれば、提出できるレベルに仕上がります。</p>
-<ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/80 bg-wa-bg p-4 rounded-lg">
-<li>IT導入補助金・ものづくり補助金・省エネ補助金が主な対象</li>
-<li>公募要領をAIに要約させると、要件の把握が速くなる</li>
-<li>締め切りや必要書類の管理にもAIカレンダーが使える</li>
-</ul>
-<p>補助金を活用できるかどうかは、情報収集と行動力の差です。AIを使えば、その差を縮められます。</p>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="001-ai-cost-reduction.html" class="text-wa-brand hover:underline">月8万円の削減！工務店がAI導入で最初にやるべき3つのこと</a></li>
-      <li><a href="024-estimate-ai-check.html" class="text-wa-brand hover:underline">見積書作成のミスをAIチェックで防ぐ方法</a></li>
-      <li><a href="035-seo-for-koumuten.html" class="text-wa-brand hover:underline">工務店ホームページのSEO対策、AIならここまでできる</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">AI活用</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">補助金申請の書類作成を<wbr>ChatGPTで<wbr>半自動化する方法</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2026.07.24（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">「使える補助金があるのは知っているけれど、公募要領が厚すぎて読む気になれず、気づけば締め切りが過ぎていた」——そんな経験はありませんか？</p>
+        <p class="mb-4">補助金は<strong>「知っている会社」と「行動できる会社」で、受け取れる金額に数十万〜数百万円単位の差</strong>がつきます。しかし、現場対応や見積業務に追われる中小工務店・リフォーム会社にとって、何十ページもある公募要領を読み解き、白紙から事業計画書を書き上げる時間はなかなか確保できません。</p>
+        <p class="mb-8">そこで強力な味方になるのが、ChatGPTやClaudeなどの生成AIを<strong>「書類作成の優秀な補助員」</strong>として組み込む運用です。公募要領の要約から、自社の実態に沿った申請書のたたき台作成、審査項目の抜け漏れチェックまでをAIに任せれば、社長や担当者は「数字の精査と最終確認」だけに集中できます。この記事では、明日から使える実践手順とコピペ用プロンプトを解説します。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. 工務店が狙える主な補助金とAIが活躍する工程</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. ChatGPTで申請書を半自動化する4ステップ手順</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！事業計画書のたたき台プロンプト例</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 採択率を落とさないための注意点（事実確認・専門家の使い分け）</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. 工務店が狙える主な補助金とAIが活躍する工程</h2>
+        <p class="mb-4">工務店やリフォーム会社が業務改善・設備投資・お施主様提案に活用できる補助金は複数あります。どの制度でも共通して重たいのが「要件の読み込み」と「文章構成」であり、こここそAIが最も得意とする領域です。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">主な補助金</th>
+                <th class="border border-wa-border p-3 text-left">工務店での主な使い道</th>
+                <th class="border border-wa-border p-3 text-left">AIで時短できる作業</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">IT導入補助金</td>
+                <td class="border border-wa-border p-3">会計ソフト・原価管理・電子契約・工程管理などのITツール導入</td>
+                <td class="border border-wa-border p-3">現状の業務課題の言語化、生産性向上ストーリーの文章化</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">ものづくり補助金</td>
+                <td class="border border-wa-border p-3">加工機械・CAD連携・新サービス開発などの設備投資</td>
+                <td class="border border-wa-border p-3">公募要領の加点項目一覧化、10ページ前後の事業計画書の下書き</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">小規模事業者持続化補助金</td>
+                <td class="border border-wa-border p-3">ホームページ改修・チラシ制作・展示会出展などの販路開拓</td>
+                <td class="border border-wa-border p-3">商圏の強み・弱み整理、施策と売上見込みのロジック作成</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">住宅省エネ系補助金</td>
+                <td class="border border-wa-border p-3">断熱窓・高効率給湯器など、お施主様向けリフォーム提案</td>
+                <td class="border border-wa-border p-3">制度要件の比較表づくり、お施主様向け案内文・締切チェック表の作成</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="mb-4">特に「事業計画書」「導入効果の説明」「地域課題への貢献」といった記述部分は、白紙から書くと丸2日かかるところを、AIに骨子と初稿を作らせれば<strong>2〜3時間</strong>まで圧縮できます。</p>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. ChatGPTで申請書を半自動化する4ステップ手順</h2>
+        <p class="mb-4">いきなり「申請書を書いて」と丸投げすると、どの会社にも当てはまる薄い文章になってしまいます。採択に近づく書類を効率よく作るには、次の4ステップで進めるのが鉄則です。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：公募要領PDFをAIに読み込ませて要件を抜き出す</strong><br>公式サイトから公募要領PDFをダウンロードしてChatGPTに添付し、「社員〇名の工務店が対象になるか」「加点項目」「必要書類とスケジュール」を箇条書きで整理させます。これだけで最初の調査時間を大幅に短縮できます。</li>
+          <li><strong>ステップ2：自社の情報メモ（箇条書き）をAIに渡す</strong><br>整った文章にする必要はありません。「従業員6名・関西で水回りリフォーム中心・見積と原価管理が紙とExcelで月30時間かかっている・導入したいソフトは〇〇」のように、現場の実態を箇条書きで10行ほど入力します。過去の採択事例があれば構成の参考として一緒に渡すとさらに精度が上がります。</li>
+          <li><strong>ステップ3：審査項目に沿って章ごとの下書きを生成させる</strong><br>「現状の課題」「導入する取り組み」「期待される数値効果」「実施スケジュール」の順に、公募要領の審査基準を満たす下書きをAIに書かせます。</li>
+          <li><strong>ステップ4：数字・固有名詞を人間が精査し、AIに審査員役で採点させる</strong><br>売上目標や削減時間などの数値を貴社の実態に合わせて修正したあと、仕上げにAIへ「厳しい審査員の立場で減点ポイントを5つ指摘して」と依頼し、論理の穴を潰して完成させます。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！事業計画書のたたき台プロンプト例</h2>
+        <p class="mb-4">以下のプロンプトをChatGPTやClaudeに貼り付け、末尾の【貴社の情報】を埋めて送信するだけで、申請書の土台となる文章が一気に組み上がります。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 役割
+あなたは、中小工務店・リフォーム会社の補助金採択を多数支援してきた中小企業診断士兼ライターです。
+
+# 目的
+以下の【貴社の情報】をもとに、補助金申請書の「1. 現状の課題」「2. 導入・実施内容」「3. 期待される定量的・定性的効果」の下書きを作成してください。
+
+# 執筆ルール
+- 抽象的な美辞麗句を避け、建設業の現場実態に即した具体的な表現にする
+- 審査員が読みやすいよう、見出し＋箇条書き＋要約文の構成にする
+- 数値が未確定の箇所は「【要確認：〇〇時間】」のようにプレースホルダーを残し、勝手な数字を捏造しない
+- 最後に、採択率を高めるために追加で用意すべき根拠資料（見積書・業務フロー図など）を3点提案する
+
+# 対象補助金
+（例：小規模事業者持続化補助金／IT導入補助金）
+
+# 貴社の情報
+- 会社規模・エリア：（例：社員5名、兵庫県で戸建てリフォーム中心）
+- 現在の困りごと：（例：現場ごとの原価集計が手作業で月末に15時間かかり、粗利の把握が2ヶ月遅れている）
+- やりたい投資内容：（例：クラウド原価管理＋AI活用による見積・請求業務の効率化）
+- 目指す変化：（例：事務作業を月15時間削減し、年間完工棟数を5件増やしたい）</pre>
+        </div>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 採択率を落とさないための注意点（事実確認・専門家の使い分け）</h2>
+        <p class="mb-4">AIは文章作成の強力な相棒ですが、補助金申請には「公的なルール」があるため、次の3点は必ず押さえておきましょう。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>AIが作った数字や制度要件をそのまま信じない</strong>：公募回ごとに補助率・上限額・締切日が変わります。AIの回答はあくまで下書きとし、最終的な要件や締切は必ず最新の公募要領（公式ページ）と突き合わせて確認してください。</li>
+          <li><strong>決算書や機密情報の取り扱いに注意する</strong>：ChatGPT等へ決算書の詳細や顧客名簿をそのまま貼るのは避け、売上規模や利益率などの概算値に丸めて入力し、設定で「学習利用オフ」にしておくと安心です。</li>
+          <li><strong>締切管理と書類集めをセットで仕組み化する</strong>：文章が早く書けても、納税証明書やGビズIDの取得が間に合わず断念するケースが多発します。Googleカレンダーやスプレッドシートで「締切2週間前」に通知が飛ぶ管理表をAIと一緒に作っておくと漏れを防げます。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">200社超の工務店・リフォーム会社の導入支援に携わるなかで、「使える補助金があるのに、忙しくて1行目すら書けずに締め切りを過ぎた」という声と同じくらい、「補助金ありきで高機能なシステムを入れ、結局現場が使わなくなった」という失敗も何度も見てきました。申請書づくりでもシステム導入でも、一番大事なのはツール選びの前に「誰が・何を・どの順番で困っているか」を正確に言語化することです。非エンジニアの私自身も2024年秋から生成AIを実務に組み込んでいますが、まずは現場の実態を箇条書きでAIに渡して7割のたたき台を作らせるだけで、心理的なハードルが一気に下がります。商工会議所や認定支援機関へ相談する際も、その下書きがあるだけで話が何倍も前に進みます。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>公募要領PDFの要約と加点項目の洗い出しをAIに任せれば、初動の調査時間を大幅に短縮できる</li>
+          <li>貴社の現場実態を箇条書きで10行渡すだけで、事業計画書の7割の下書きが数分で完成する</li>
+          <li>仕上げにAIへ「厳しい審査員役」でダメ出しさせると、論理の抜け漏れを提出前に潰せる</li>
+          <li>最新要件・数字の最終確認は人間が行い、締切と必要書類の管理表もあわせて作っておくのが成功のコツ</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. ChatGPTで作成した文章を補助金申請書に使うこと自体は問題ありませんか？</p>
+            <p class="text-wa-text text-base m-0">AIを下書き作成や文章推敲の補助として活用すること自体は一般的です。ただし、貴社の実態と異なる虚偽の記載や、他社事例の丸写しにならないよう、必ず自社の事実と数字をもとに内容を確認・編集したうえで提出してください。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 行政書士や中小企業診断士に頼む場合でもAIを使う意味はありますか？</p>
+            <p class="text-wa-text text-base m-0">大いにあります。専門家へ丸投げするとヒアリングに時間がかかったり着手金が高くなったりしますが、AIで現状の課題や導入効果を整理したメモを事前に渡すことで、打ち合わせの質が上がり、採択率の高い申請書に仕上がりやすくなります。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 無料版のChatGPTでも公募要領PDFを読み込ませられますか？</p>
+            <p class="text-wa-text text-base m-0">無料版でもファイル添付は可能ですが回数制限があります。複数の公募要領を比較したり、何往復も推敲したりする場合は、月額3,000円前後の有料プランを使うか、PDF読み込みに強いClaudeやNotebookLMを併用するのがおすすめです。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="001-ai-cost-reduction.html" class="text-wa-brand hover:underline">月8万円の削減！工務店がAI導入で最初にやるべき3つのこと</a></li>
+            <li><a href="024-estimate-ai-check.html" class="text-wa-brand hover:underline">見積書作成のミスをAIチェックで防ぐ方法</a></li>
+            <li><a href="035-seo-for-koumuten.html" class="text-wa-brand hover:underline">工務店ホームページのSEO対策、AIならここまでできる</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">元・施工管理として約1,200件の現場を経験後、建設向けクラウドの導入支援に200社超携わる。非エンジニアながら2024年秋から生成AIとGAS・API連携を実務に組み込み、使われない高額システムに頼らず「今ある環境で小さく試して定着させる」中小工務店向けのAI活用を伴走支援。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">補助金書類や事務作業を、AIでラクにする仕組みを作りませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、書類作成のAI化から日々の業務効率化まで現場目線で伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -142,38 +278,33 @@ AIを「書類作成の">
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>

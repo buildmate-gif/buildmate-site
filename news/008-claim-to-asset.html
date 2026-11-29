@@ -15,11 +15,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>クレームを資産に変える！アフターメンテナンスの自動化戦略 | BuildMate</title>
     <link rel="canonical" href="https://buildmate-ai.com/news/008-claim-to-asset.html">
-    <meta name="description" content="クレームは、実は最大の営業チャンスです。不満を抱えたまま黙って去るお客様より、クレームを言ってくれるお客様の方が、誠実に対応すれば長期的なファンになりやすい。この逆転発想がアフターメンテナンス自動化の">
+    <meta name="description" content="工務店・リフォーム会社のクレーム対応や修繕履歴をスプレッドシートとAIで資産化し、「攻めのアフターメンテナンス」へ変える実践手順と分析プロンプトを元・施工管理が解説します。">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="article">
     <meta property="og:title" content="クレームを資産に変える！アフターメンテナンスの自動化戦略 | BuildMate">
-    <meta property="og:description" content="クレームは、実は最大の営業チャンスです。不満を抱えたまま黙って去るお客様より、クレームを言ってくれるお客様の方が、誠実に対応すれば長期的なファンになりやすい。この逆転発想がアフターメンテナンス自動化の">
+    <meta property="og:description" content="工務店・リフォーム会社のクレーム対応や修繕履歴をスプレッドシートとAIで資産化し、「攻めのアフターメンテナンス」へ変える実践手順と分析プロンプトを解説します。">
     <meta property="og:url" content="https://buildmate-ai.com/news/008-claim-to-asset.html">
     <meta property="og:site_name" content="BuildMate">
     <meta property="og:locale" content="ja_JP">
@@ -39,15 +39,15 @@
         }
     </script>
     <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "Article", "headline": "クレームを資産に変える！アフターメンテナンスの自動化戦略", "datePublished": "2025-12-01", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/008-claim-to-asset.html"}}
+{"@context": "https://schema.org", "@type": "Article", "headline": "クレームを資産に変える！アフターメンテナンスの自動化戦略", "datePublished": "2025-12-01", "dateModified": "2026-11-29", "image": "https://buildmate-ai.com/ogp.png", "author": {"@type": "Person", "name": "木村 拓隆", "jobTitle": "BuildMate代表・AI活用伴走者"}, "publisher": {"@type": "Organization", "name": "BuildMate（ビルドメイト）", "url": "https://buildmate-ai.com"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://buildmate-ai.com/news/008-claim-to-asset.html"}}
 </script>
-<style>.text-balance{text-wrap:balance}.text-pretty{text-wrap:pretty}.break-keep{word-break:keep-all;line-break:strict}</style>    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
+    <meta property="og:image" content="https://buildmate-ai.com/ogp.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://buildmate-ai.com/ogp.png">
 </head>
 <body class="bm-article-page bg-wa-bg text-wa-text font-sans antialiased">
 
-        <header class="site-header">
+  <header class="site-header">
     <div class="header-in">
       <a href="../index.html" class="site-logo">
         <span class="site-logo-mark">B</span>
@@ -68,8 +68,8 @@
     </div>
   </header>
 
-<!-- モバイルメニュー -->
-<div id="mobile-menu">
+  <!-- モバイルメニュー -->
+  <div id="mobile-menu">
     <button class="mm-close" onclick="closeMobileMenu()">✕ 閉じる</button>
     <a href="../index.html" onclick="closeMobileMenu()">ホーム</a>
     <a href="../services.html" onclick="closeMobileMenu()">サービス・効果</a>
@@ -79,48 +79,187 @@
     <a href="../gas.html" onclick="closeMobileMenu()">GAS活用事例</a>
     <a href="../about.html" onclick="closeMobileMenu()">代表プロフィール・事業概要</a>
     <a href="../contact.html" class="mm-cta" onclick="closeMobileMenu()">無料相談</a>
-</div>
+  </div>
 
-    <main class="pt-32 pb-24 px-6">
-        <div class="max-w-[800px] mx-auto">
-            <nav class="text-sm text-wa-gray mb-8">
-                <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
-                <span class="mx-2">/</span>
-                <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
-                <span class="mx-2">/</span>
-                <span>クレームを資産に変える！アフターメンテナンスの自動化戦略</span>
-            </nav>
+  <main class="pt-32 pb-24 px-6">
+    <div class="max-w-[800px] mx-auto">
+      <nav class="text-sm text-wa-gray mb-8">
+        <a href="../index.html" class="hover:text-wa-brand">ホーム</a>
+        <span class="mx-2">/</span>
+        <a href="../news.html" class="hover:text-wa-brand">コラム一覧</a>
+        <span class="mx-2">/</span>
+        <span>クレームを資産に変える！アフターメンテナンスの自動化戦略</span>
+      </nav>
 
-            <div class="mb-10">
-                <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 rounded-full mb-4">アフター</span>
-                <h1 class="break-keep text-balance text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">クレームを<wbr>資産に<wbr>変える！<wbr>アフターメンテナンスの<wbr>自動化戦略</h1>
-            </div>
-
-            <article class="bg-white rounded-wa p-8 md:p-12 shadow-sm border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
-                <p>クレームは、実は最大の営業チャンスです。不満を抱えたまま黙って去るお客様より、クレームを言ってくれるお客様の方が、誠実に対応すれば長期的なファンになりやすい。この逆転発想がアフターメンテナンス自動化の出発点です。</p>
-<h2 class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b-2 border-wa-brand/20 pb-2">修繕データをAIに蓄積させる</h2>
-<p>過去のクレーム内容・修繕箇所・対応履歴をAIに読み込ませると、「この築年数・この工法の家で起きやすいトラブル」を予測できるようになります。問題が起きる前に先手を打つ「攻めのアフター」へ転換することで、お客様からの信頼と紹介受注が自然と増えていきます。</p>
-<p>クレーム対応の記録は、会社の財産です。「どんな不具合が、いつ、どの工法の家で起きたか」を蓄積することで、施工品質の改善にもつながります。クレームは記録しなければ資産になりません。まずはシンプルなスプレッドシートで対応履歴を蓄積するところから始めてみましょう。</p>
-            
-                <div class="mt-10 pt-8 border-t border-wa-border">
-                    <p class="font-bold text-wa-brand mb-4">関連記事</p>
-                    <ul class="space-y-2">
-      <li><a href="002-afterservice-letter.html" class="text-wa-brand hover:underline">「売りっぱなし」と言わせない。AIで書く心のこもった手紙術</a></li>
-      <li><a href="023-newsletter-30min.html" class="text-wa-brand hover:underline">ニュースレター作成時間を3日から30分に短縮する技</a></li>
-      <li><a href="028-line-progress-report.html" class="text-wa-brand hover:underline">「施主様向けLINE」で満足度を高める進捗報告のコツ</a></li>
-                    </ul>
-                </div>
-            </article>
-
-            <div class="mt-12 text-center">
-                <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand rounded-wa font-bold hover:bg-wa-brand hover:text-white transition-colors">
-                    ← コラム一覧に戻る
-                </a>
-            </div>
+      <div class="mb-8">
+        <span class="inline-block bg-wa-brand text-white text-sm font-bold px-4 py-1 mb-4">アフター</span>
+        <h1 class="jp-keep text-2xl md:text-4xl font-serif font-bold text-wa-text leading-tight mb-4">クレームを資産に変える！<wbr>アフターメンテナンスの<wbr>自動化戦略</h1>
+        <div class="flex items-center gap-4 text-sm text-wa-gray">
+          <span class="flex items-center gap-1"><i data-lucide="user" class="w-4 h-4"></i>木村 拓隆</span>
+          <span class="flex items-center gap-1 font-mono"><i data-lucide="calendar" class="w-4 h-4"></i>2025.12.01（更新：2026.11.29）</span>
         </div>
-    </main>
+      </div>
 
-            <footer class="site-footer">
+      <article class="bg-white p-8 md:p-12 border border-wa-border prose prose-lg max-w-none text-wa-text leading-loose">
+        <p class="font-bold text-xl mb-6 text-wa-brand">クレームは、実は最大の営業チャンス——「場当たり対応」をやめて記録を溜めるだけで、会社の最強資産に変わります。</p>
+        <p class="mb-4">「引き戸の動きが重い」「クロスの角が割れてきた」「雨どいから水が垂れる」——引き渡し後に届く不具合の連絡に、ため息をついていませんか？しかし、不満を抱えたまま黙って他社へリフォームを頼んでしまうお施主様より、わざわざ貴社へ声を届けてくださるお施主様の方が、誠実かつ迅速に対応すれば<strong>長期的なファンになりやすい</strong>のが住宅業界の真実です。</p>
+        <p class="mb-8">この逆転発想をさらに一段引き上げるのが、スプレッドシートと生成AIを組み合わせた<strong>「アフターメンテナンスの自動化・資産化」</strong>です。過去の修繕・クレーム履歴を蓄積してAIに分析させれば、「どの築年数・どの仕様で何が起きやすいか」を先読みし、問題が起きる前にこちらから点検案内を出す「攻めのアフター」へ転換できます。この記事では、今日から始められる記録の型とAI分析プロンプトを解説します。</p>
+
+        <nav class="bm-article-toc my-8 p-6 bg-wa-bg border border-wa-border" aria-label="目次">
+          <p class="font-bold text-wa-brand mb-3 text-base">この記事の目次</p>
+          <ol class="space-y-2 text-sm md:text-base m-0 pl-0" style="list-style:none;">
+            <li><a href="#sec-1" class="text-wa-brand hover:underline">1. 「受け身の火消し」と「攻めのアフター」は何が違うのか</a></li>
+            <li><a href="#sec-2" class="text-wa-brand hover:underline">2. 修繕・クレーム履歴を資産化する4ステップ手順</a></li>
+            <li><a href="#sec-3" class="text-wa-brand hover:underline">3. そのまま使える！修繕データ分析＆先回り案内プロンプト例</a></li>
+            <li><a href="#sec-4" class="text-wa-brand hover:underline">4. 現場で定着させるための注意点（犯人探しにしない運用）</a></li>
+            <li><a href="#sec-5" class="text-wa-brand hover:underline">5. この記事のまとめ</a></li>
+            <li><a href="#sec-6" class="text-wa-brand hover:underline">6. よくある質問</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="sec-1" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">1. 「受け身の火消し」と「攻めのアフター」は何が違うのか</h2>
+        <p class="mb-4">多くの中小工務店では、クレーム対応が担当者の携帯電話や頭の中だけで完結し、せっかくの経験が社内に残りません。その結果、同じ不具合を別の現場でも繰り返し、お施主様からの電話に追われ続ける悪循環に陥ります。修繕履歴をデータとして残すだけで、アフター対応の景色は次のように変わります。</p>
+
+        <div class="overflow-x-auto my-6">
+          <table class="w-full text-sm border-collapse border border-wa-border bg-white">
+            <thead>
+              <tr class="bg-wa-bg text-wa-brand">
+                <th class="border border-wa-border p-3 text-left">比較項目</th>
+                <th class="border border-wa-border p-3 text-left">従来の「受け身の火消し」</th>
+                <th class="border border-wa-border p-3 text-left">データ＋AIの「攻めのアフター」</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">不具合の把握</td>
+                <td class="border border-wa-border p-3">お施主様からの電話で初めて気づく</td>
+                <td class="border border-wa-border p-3">築年数・季節の傾向から事前に点検案内を送る</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">対応履歴の管理</td>
+                <td class="border border-wa-border p-3">担当者の記憶やLINEに埋もれ、引き継げない</td>
+                <td class="border border-wa-border p-3">スプレッドシートに集約し、誰でも過去の経緯を即確認</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">施工品質への還元</td>
+                <td class="border border-wa-border p-3">同じ納まり・同じ建材で何度も再発する</td>
+                <td class="border border-wa-border p-3">AIで頻出原因を抽出し、標準仕様や職人への申し送りを改善</td>
+              </tr>
+              <tr>
+                <td class="border border-wa-border p-3 font-bold">お施主様の印象</td>
+                <td class="border border-wa-border p-3">「言わないと来てくれない」「対応が遅い」</td>
+                <td class="border border-wa-border p-3">「プロ目線で先回りしてくれる」と信頼・紹介につながる</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 id="sec-2" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">2. 修繕・クレーム履歴を資産化する4ステップ手順</h2>
+        <p class="mb-4">高価なアフター管理システムをいきなり導入する必要はありません。まずはGoogleフォームとスプレッドシート、そして生成AIを組み合わせた次の4ステップから始めるのが最も挫折しにくい方法です。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-3 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>ステップ1：スマホから1分で入力できる「修繕記録フォーム」を作る</strong><br>Googleフォームで「物件ID（またはイニシャル）」「築年数」「部位（建具・クロス・水回り・外装など）」「症状」「原因と処置」「かかった費用」の6項目だけ入力できるようにします。現場からの帰り道にスマホで1分で登録完了です。</li>
+          <li><strong>ステップ2：対応ステータスを自動リマインドする</strong><br>スプレッドシートに溜まった記録のうち、「手配中」「メーカー回答待ち」のまま3日以上動いていない案件を、GAS（Google Apps Script）で毎朝社内チャットやメールへ自動通知します。これで「連絡忘れ」による二次クレームをゼロにできます。</li>
+          <li><strong>ステップ3：四半期に一度、溜まった履歴をAIにまとめて分析させる</strong><br>20〜30件ほど記録が溜まったら、個人名を除いた表データをAIに貼り付け、「再発が多い部位」「季節特有のトラブル」「設計・施工時に防げるポイント」を抽出させます。</li>
+          <li><strong>ステップ4：分析結果から「先回りメンテナンス案内」と「チェックリスト」を作る</strong><br>「築2年目の冬にクロス隙間・建具調整が多い」と分かれば、該当するOB施主様へ事前に点検案内を送り、同時に新築・リフォームの社内完了検査チェック項目へ反映します。</li>
+        </ul>
+
+        <h2 id="sec-3" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">3. そのまま使える！修繕データ分析＆先回り案内プロンプト例</h2>
+        <p class="mb-4">スプレッドシートに蓄積した修繕履歴（個人名を伏せたもの）をコピーし、以下のプロンプトの末尾に貼り付けてAIへ送信するだけで、施工品質の改善点とOB様向け案内文まで一気に出力できます。</p>
+
+        <div class="bg-[#1A2535] text-[#F7F2EA] p-6 my-6 border border-wa-border">
+          <p class="text-xs font-mono text-[#B99745] mb-3 font-bold">COPY &amp; PASTE PROMPT</p>
+          <pre class="whitespace-pre-wrap text-sm font-mono leading-relaxed m-0 overflow-x-auto"># 役割
+あなたは、住宅工務店の品質管理とアフターメンテナンスに精通した業務改善コンサルタントです。
+
+# 目的
+以下の【修繕・クレーム履歴データ】を分析し、再発防止と「攻めのアフター案内」に活かせるレポートを作成してください。
+
+# 出力してほしい内容（3点）
+1. 頻出トラブルの傾向分析：築年数・季節・部位ごとに起きやすい不具合トップ3を整理
+2. 施工・引き渡し時の再発防止策：現場監督や職人が完了検査で確認すべきチェック項目を5つ提案
+3. OB施主様への「先回り案内文」：最も多いトラブルを未然に防ぐための、温かく安心感のあるLINE／メール案内文（250字程度）
+
+# 修繕・クレーム履歴データ（個人名なし）
+（ここにスプレッドシートの表を貼り付け）
+例：
+2025/11 | 築1年 | 建具 | 引き戸のソフトクローズが効きにくい | 戸車調整で完了 | 0円
+2025/12 | 築2年 | 内装 | リビング入隅のクロス隙間 | コークボンド補修 | 3,000円
+2026/02 | 築5年 | 設備 | エコキュートからエラー表示 | フィルター清掃・メーカー点検手配 | 0円</pre>
+        </div>
+
+        <h2 id="sec-4" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">4. 現場で定着させるための注意点（犯人探しにしない運用）</h2>
+        <p class="mb-4">クレーム記録の仕組みを作っても、運用を誤るとスタッフが入力を嫌がり形骸化してしまいます。現場で気持ちよく回り続けるためのルールは次の3つです。</p>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li><strong>「誰のミスか」ではなく「どう仕組みで防ぐか」を記録する</strong>：担当者や協力業者を責める空気があると、小さな不具合が隠されてしまいます。「次に同じ現場で困らないためのメモ」として位置づけましょう。</li>
+          <li><strong>お施主様への謝罪・お詫びメールはAI下書き＋人間の確認で即レス</strong>：初動の速さがクレーム沈静化の8割を決めます。AIにお詫びと訪問日程調整の下書きを30秒で作らせ、担当者が気持ちを確認してから当日中に返信するルールが効果的です。</li>
+          <li><strong>有償・無償の線引き基準もデータと一緒に残す</strong>：保証期間外の修繕費用の目安を履歴に残しておくと、新人スタッフでも「これくらいならいくら掛かります」と誠実かつ迷わず案内できるようになります。</li>
+        </ul>
+
+        <div class="bg-wa-bg p-6 border border-wa-border my-8 text-wa-text">
+          <p class="font-bold text-wa-brand mb-2">元・施工管理からのひとこと</p>
+          <p class="m-0 text-base leading-relaxed">約1,200件の建築・リフォーム現場を経験して痛感したのは、木が呼吸し設備が消耗する以上、不具合が一切起きない家は存在しないということです。本当に差がつくのは「売った後」にどれだけ誠実に、抜け漏れなく向き合えるか。200社超の工務店を支援してきた中でも、高額な専用ソフトを入れただけでは現場は動かず、むしろ普段使っているGoogleフォームやスプレッドシートで「まず1行残す」小さく始められる仕組みのほうが定着します。私自身も非エンジニアですが、2024年秋からAIとGASを組み合わせた通知・分析の仕組みを自分で組むようになり、事務の手間を減らすほどお施主様への初動と信頼が厚くなる手応えを感じています。 —— BuildMate代表・木村拓隆</p>
+        </div>
+
+        <h2 id="sec-5" class="font-bold text-xl mt-8 mb-4 text-wa-brand border-b border-wa-border pb-2">5. この記事のまとめ</h2>
+        <ul class="list-disc pl-5 mb-6 space-y-2 text-wa-text/90 bg-wa-bg p-5">
+          <li>クレームを伝えてくれるお施主様は、誠実な対応によって最も強いファン・紹介者になってくれる存在</li>
+          <li>Googleフォーム＋スプレッドシートで「1分で残せる修繕台帳」を作り、未対応案件は自動リマインドで放置を防ぐ</li>
+          <li>溜まった履歴をAIに分析させれば、施工品質の改善点とOB様への先回りメンテナンス案内が自動で作れる</li>
+          <li>犯人探しではなく「会社全体の知恵を貯める」姿勢で運用することが、現場定着の最大のポイント</li>
+        </ul>
+
+        <h2 id="sec-6" class="font-bold text-xl mt-10 mb-4 text-wa-brand border-b border-wa-border pb-2">6. よくある質問</h2>
+        <div class="space-y-6">
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. クレーム件数がまだ少ないのですが、今から記録する意味はありますか？</p>
+            <p class="text-wa-text text-base m-0">大いにあります。件数が少ないうちから「小さな建具調整」や「お施主様からのちょっとした質問」まで記録しておくと、1年後には貴社ならではの傾向がくっきり見えてきます。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. パソコンが苦手な現場監督でも続けられますか？</p>
+            <p class="text-wa-text text-base m-0">はい。GoogleフォームのURLをスマホのホーム画面にアイコンとして置いておけば、選択肢をタップして音声入力で一言入れるだけで記録できます。パソコンを開く必要はありません。</p>
+          </div>
+          <div class="bg-wa-bg p-5">
+            <p class="font-bold text-wa-brand mb-2">Q. 過去の紙の点検記録やLINE履歴もデータ化できますか？</p>
+            <p class="text-wa-text text-base m-0">まずは直近1年分や、今月から発生する案件から始めるのがおすすめです。紙の点検表もスマホで写真を撮ってAIに読み込ませれば、スプレッドシート用の表形式へ数秒で文字起こしできます。</p>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-8 border-t border-wa-border">
+          <p class="font-bold text-wa-brand mb-4">関連記事</p>
+          <ul class="space-y-2">
+            <li><a href="002-afterservice-letter.html" class="text-wa-brand hover:underline">「売りっぱなし」と言わせない。AIで書く心のこもった手紙術</a></li>
+            <li><a href="023-newsletter-30min.html" class="text-wa-brand hover:underline">ニュースレター作成時間を3日から30分に短縮する技</a></li>
+            <li><a href="028-line-progress-report.html" class="text-wa-brand hover:underline">「施主様向けLINE」で満足度を高める進捗報告のコツ</a></li>
+          </ul>
+        </div>
+      </article>
+
+      <div class="mt-8 bg-white p-6 border border-wa-border flex items-start gap-5">
+        <img src="../HP_profile.webp" alt="木村 拓隆（BuildMate代表）" loading="lazy" style="width:72px;height:72px;object-fit:cover;object-position:top;flex-shrink:0;">
+        <div>
+          <p class="font-bold text-wa-text mb-1">木村 拓隆（BuildMate代表）</p>
+          <p class="text-[15px] md:text-base text-wa-gray leading-relaxed m-0">接客・営業の現場からキャリアを始め、約1,200件の建築・リフォーム現場で施工管理を経験。その後、建設向けSaaSで200社超の導入支援に携わってきた。非エンジニアながら2024年秋から生成AIとGASを実務で自ら構築・活用し、「中小工務店の『売った後』を、AIと業務改善で支える」を軸にBuildMateで伴走支援を提供。関西拠点・全国オンライン対応。</p>
+        </div>
+      </div>
+
+      <div class="mt-8 bg-white p-8 border border-wa-border text-center">
+        <p class="font-bold text-lg text-wa-brand mb-2">貴社専用の「アフター管理・自動リマインド」を作りませんか？</p>
+        <p class="text-wa-gray text-base md:text-lg mb-6 leading-relaxed max-w-2xl mx-auto">BuildMateでは、社員3〜10名規模の工務店・リフォーム会社向けに、高額ソフトを使わずGoogleツールとAIで回るアフター管理体制の構築を伴走支援しています。押し売りは一切いたしません。</p>
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="../contact.html" class="inline-flex items-center gap-2 px-8 py-3 bg-wa-accent hover:opacity-90 text-white font-bold transition-colors"><i data-lucide="mail" class="w-4 h-4"></i>無料相談</a>
+          <a href="../diagnosis.html" class="inline-flex items-center gap-2 px-6 py-3 border border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">3分AI診断を受ける</a>
+        </div>
+      </div>
+
+      <div class="mt-10 text-center">
+        <a href="../news.html" class="inline-flex items-center gap-2 px-8 py-3 border-2 border-wa-brand text-wa-brand font-bold hover:bg-wa-brand hover:text-white transition-colors">
+          ← コラム一覧に戻る
+        </a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
     <div class="footer-in">
       <div class="footer-links">
         <a href="../news.html">コラム一覧</a>
@@ -134,38 +273,33 @@
     </div>
   </footer>
 
-    <script>lucide.createIcons();</script>
-<script id="buildmate-mobile-menu-script">
-(function() {
-    function getMobileMenu() {
-        return document.getElementById('mobile-menu');
-    }
-
-    window.closeMobileMenu = function() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'none';
-        document.body.style.overflow = '';
-    };
-
-    function openMobileMenu() {
-        const menu = getMobileMenu();
-        if (!menu) return;
-        menu.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const button = document.getElementById('mobile-menu-btn');
-        if (button) {
-            button.addEventListener('click', openMobileMenu);
-        }
-        document.addEventListener('keydown', function(event) {
-            if (event.key === 'Escape') closeMobileMenu();
-        });
-    });
-})();
-</script>
-<script src="../motion.js" defer></script>
+  <script>lucide.createIcons();</script>
+  <script id="buildmate-mobile-menu-script">
+  (function() {
+      function getMobileMenu() {
+          return document.getElementById('mobile-menu');
+      }
+      window.closeMobileMenu = function() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'none';
+          document.body.style.overflow = '';
+      };
+      function openMobileMenu() {
+          const menu = getMobileMenu();
+          if (!menu) return;
+          menu.style.display = 'flex';
+          document.body.style.overflow = 'hidden';
+      }
+      document.addEventListener('DOMContentLoaded', function() {
+          const button = document.getElementById('mobile-menu-btn');
+          if (button) button.addEventListener('click', openMobileMenu);
+          document.addEventListener('keydown', function(event) {
+              if (event.key === 'Escape') closeMobileMenu();
+          });
+      });
+  })();
+  </script>
+  <script src="../motion.js" defer></script>
 </body>
 </html>
