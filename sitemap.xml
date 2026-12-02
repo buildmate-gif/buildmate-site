@@ -746,10 +746,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <!-- 工務店の数量拾い出し（積算）をAIで自動化する方法｜丸1日→2時間に短縮 -->
+  <!-- 図面の数量拾い出し（積算）をAIで自動化する方法とコツ｜丸1日→2時間に短縮 -->
   <url>
     <loc>https://buildmate-ai.com/news/094-sekisan-ai.html</loc>
-    <lastmod>2026-02-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
