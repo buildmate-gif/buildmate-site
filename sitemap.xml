@@ -620,10 +620,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <!-- 工務店の社内会議の議事録作成をAIで自動化する方法｜45分→5分に短縮 -->
+  <!-- 建設業・製造業のAI議事録ツールは不要？無料文字起こし＋AIで45分→5分にする手順 -->
   <url>
     <loc>https://buildmate-ai.com/news/070-gijiroku-ai.html</loc>
-    <lastmod>2026-04-17</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
