@@ -592,10 +592,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <!-- 工務店の安全管理（KY活動・ヒヤリハット）をAI・GASで自動化する方法｜30分→10分に短縮 -->
+  <!-- 工務店のKY活動・ヒヤリハット管理をAI・GASで無料自動化｜アプリ不要で30分→10分 -->
   <url>
     <loc>https://buildmate-ai.com/news/078-safety-gas.html</loc>
-    <lastmod>2026-05-04</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1074,7 +1074,7 @@
   </url>
   <url>
     <loc>https://buildmate-ai.com/news/ai-18-renraku.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
