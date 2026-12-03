@@ -613,10 +613,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
-  <!-- 工務店の工事進捗報告をAI・GASで自動化する方法｜30分/件→5分を実現 -->
+  <!-- 工務店の工事進捗報告をAI・GASで自動化する方法｜写真付き報告書を30分→5分に -->
   <url>
     <loc>https://buildmate-ai.com/news/031-shinchoku-gas.html</loc>
-    <lastmod>2026-04-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
